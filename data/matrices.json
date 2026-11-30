@@ -1,6 +1,6 @@
 {
  "esquema": 2,
- "actualizado": "2026-11-30T13:43:38-05:00",
+ "actualizado": "2026-11-30T13:44:41-05:00",
  "plantilla": {
   "lugar": "Proyecto Buriticá",
   "departamento": "Departamento de Tribología",
@@ -15820,7 +15820,7 @@
    "codigo": "",
    "lugar": "Proyecto Buriticá",
    "fechaElaboracion": "2024-01-08",
-   "actualizado": "2026-11-08T12:32:25-05:00",
+   "actualizado": "2026-11-30T13:44:41-05:00",
    "imagen": "img/equipos/cat-tl1055d.jpg",
    "puntos": [
     {
@@ -15842,7 +15842,7 @@
      "tarea": "Lubricado",
      "intervaloCambio": "2000 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "250 H",
+     "intervaloMuestreo": "500 H",
      "revisionNivel": ""
     },
     {
