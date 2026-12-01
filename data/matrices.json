@@ -1,6 +1,6 @@
 {
  "esquema": 2,
- "actualizado": "2026-12-01T16:49:44-05:00",
+ "actualizado": "2026-12-01T16:50:24-05:00",
  "plantilla": {
   "lugar": "Proyecto Buriticá",
   "departamento": "Departamento de Tribología",
@@ -2772,7 +2772,7 @@
    "codigo": "",
    "lugar": "Proyecto Buriticá",
    "fechaElaboracion": "2024-01-08",
-   "actualizado": "2026-11-08T11:23:43-05:00",
+   "actualizado": "2026-12-01T16:50:24-05:00",
    "imagen": "img/equipos/boom-truck-sl2.jpg",
    "puntos": [
     {
@@ -2794,7 +2794,7 @@
      "tarea": "Lubricado",
      "intervaloCambio": "2000 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "250 H",
+     "intervaloMuestreo": "1000 H",
      "revisionNivel": ""
     },
     {
