@@ -1053,7 +1053,7 @@ async function guardarPanelesEnGitHub(pn, registro, progreso) {
 
 /* ------------------------------------------------------------- Editor */
 const CAMPOS_PUNTO = [
-  ['componente', 'Componente', true], ['codigoLIS', 'Código lubricante (LIS)'], ['lubricante', 'Lubricante', false, 'doble'],
+  ['componente', 'Nombre del punto (componente)', true, 'completo'], ['codigoLIS', 'Código lubricante (LIS)'], ['lubricante', 'Lubricante', false, 'doble'],
   ['cantidad', 'Cantidad total (gal)'], ['intervaloCambio', 'Intervalo de cambio de aceite'], ['intervaloMuestreo', 'Intervalo de muestreo (h)'],
   ['metodo', 'Método'], ['tarea', 'Tarea'], ['revisionNivel', 'Revisión de nivel'],
 ];
@@ -1205,7 +1205,11 @@ function vistaEditor(id) {
       const i = +t.closest('[data-i]').dataset.i;
       b.puntos[i][t.dataset.k] = t.value;
       t.closest('.campo')?.classList.remove('invalido');
-      if (t.dataset.k === 'componente') t.closest('.ed-punto').querySelector('.ed-punto-cab b').textContent = t.value || `Punto ${i + 1}`;
+      if (t.dataset.k === 'componente') {
+        if (/\n/.test(t.value)) { t.value = t.value.replace(/\s*\n\s*/g, ' '); b.puntos[i].componente = t.value; }
+        ajustarAlto(t);
+        t.closest('.ed-punto').querySelector('.ed-punto-cab b').textContent = t.value || `Punto ${i + 1}`;
+      }
       if (t.dataset.k === 'codigoLIS') { const pv = t.closest('.campo').querySelector('[data-lis-prev]'); if (pv) pv.innerHTML = lisImg(t.value) || (vacio(t.value) ? '' : '<small>Sin color registrado</small>'); }
     } else if (t.id === 'u-buscar') {
       pintarUnidadesEditor();
@@ -1297,6 +1301,8 @@ function autocompletarLubricante(i) {
   return true;
 }
 
+function ajustarAlto(t) { t.style.height = 'auto'; t.style.height = `${t.scrollHeight + 2}px`; }
+
 function pintarPuntosEditor() {
   const b = estado.editor.borrador, n = b.puntos.length;
   $('#ed-puntos').innerHTML = b.puntos.map((p, i) => `
@@ -1308,13 +1314,22 @@ function pintarPuntosEditor() {
           <button type="button" class="btn btn-icono btn-peligro btn-peq" data-accion="borrar-punto" aria-label="Eliminar punto ${i + 1}">${I('basura')}</button>
         </div></div>
       <div class="rejilla rejilla-pts">
-        ${CAMPOS_PUNTO.map(([k, etq, req, cls]) => `<label class="campo ${cls || ''}"><span>${etq}${req ? ' <span class="req">*</span>' : ''}</span>
+        ${CAMPOS_PUNTO.map(([k, etq, req, cls]) => k === 'componente' ? `<label class="campo ${cls}"><span>${etq} <span class="req">*</span></span>
+          <textarea data-k="componente" rows="1" class="ed-nombre-punto" autocomplete="off" placeholder="Ej.: Motor, Transmisión, Diferencial trasero">${esc(p.componente || '')}</textarea></label>` : `<label class="campo ${cls || ''}"><span>${etq}${req ? ' <span class="req">*</span>' : ''}</span>
           <input data-k="${k}" value="${esc(p[k] || '')}" autocomplete="off" ${k === 'lubricante' ? 'list="dl-lub"' : k === 'metodo' ? 'list="dl-metodo"' : k === 'tarea' ? 'list="dl-tarea"' : ''}
           ${k === 'cantidad' ? 'inputmode="decimal" placeholder="Ej.: 4,5"' : k === 'intervaloCambio' ? 'placeholder="Ej.: 500 h"' : k === 'intervaloMuestreo' ? 'placeholder="Ej.: 250"' : k === 'codigoLIS' ? 'list="dl-lis"' : ''}>
           ${k === 'codigoLIS' ? `<span class="lis-prev" data-lis-prev>${lisImg(p.codigoLIS) || (vacio(p.codigoLIS) ? '' : '<small>Sin color registrado</small>')}</span>` : ''}
           ${k === 'lubricante' ? '<small>Si elige un lubricante registrado se completan el código LIS y la ficha técnica.</small>' : ''}</label>`).join('')}
       </div>
     </div>`).join('');
+  $$('#ed-puntos .ed-nombre-punto').forEach((t) => {
+    ajustarAlto(t);
+    t.addEventListener('keydown', (e) => { if (e.key === 'Enter') e.preventDefault(); });
+  });
+  $$('#ed-puntos .ed-punto-cab b').forEach((h) => {
+    h.title = 'Editar el nombre del punto';
+    h.addEventListener('click', () => { const t = h.closest('.ed-punto').querySelector('.ed-nombre-punto'); t.focus(); t.setSelectionRange(t.value.length, t.value.length); });
+  });
 }
 
 function pintarFotoEditor() {
