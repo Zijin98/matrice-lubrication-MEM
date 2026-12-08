@@ -1,6 +1,6 @@
 {
  "esquema": 2,
- "actualizado": "2026-12-08T07:08:02-05:00",
+ "actualizado": "2026-12-08T10:12:36-05:00",
  "plantilla": {
   "lugar": "Proyecto Buriticá",
   "departamento": "Departamento de Tribología",
@@ -16919,7 +16919,7 @@
    "codigo": "",
    "lugar": "Proyecto Buriticá",
    "fechaElaboracion": "2024-01-08",
-   "actualizado": "2026-12-07T08:46:06-05:00",
+   "actualizado": "2026-12-08T10:12:36-05:00",
    "imagen": "img/equipos/cat-vibrocompatador-xsmg.jpg",
    "puntos": [
     {
@@ -16945,36 +16945,36 @@
      "revisionNivel": ""
     },
     {
-     "componente": "REDUCTOR DEL ENGRANAJE DEL EJE Y EL DIFERENCIAL TRASERO",
+     "componente": "REDUCTOR DE ENGRANAJES TRASERO",
      "codigoLIS": "GL5-80W90-M-G2",
      "lubricante": "Chevron Delo Gear LS SAE 80W90",
      "cantidad": "2,7",
      "tarea": "Lubricado",
-     "intervaloCambio": "2000 H",
+     "intervaloCambio": "1000 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "1000 H",
+     "intervaloMuestreo": "500 H",
      "revisionNivel": ""
     },
     {
-     "componente": "MANDO FINAL TRASERO EJE",
+     "componente": "EJE DIFERENCIAL TRASERO Y MANDOS FINALES",
      "codigoLIS": "GL5-80W90-M-G2",
      "lubricante": "Chevron Delo Gear LS SAE 80W90",
      "cantidad": "0,8",
      "tarea": "Lubricado",
-     "intervaloCambio": "2000 H",
+     "intervaloCambio": "1000 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "N/A",
+     "intervaloMuestreo": "500 H",
      "revisionNivel": ""
     },
     {
-     "componente": "MANDO FINAL DELANTERO TAMBOR/CAJA EXCENTRICA",
+     "componente": "EJE DELANTERO TAMBOR/CAJA EXCENTRICA",
      "codigoLIS": "GL5-80W90-M-G2",
      "lubricante": "Chevron Delo Gear LS SAE 80W90",
      "cantidad": "12",
      "tarea": "Lubricado",
-     "intervaloCambio": "2000 H",
+     "intervaloCambio": "1000 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "N/A",
+     "intervaloMuestreo": "500 H",
      "revisionNivel": ""
     },
     {
