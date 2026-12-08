@@ -1,6 +1,6 @@
 {
  "esquema": 2,
- "actualizado": "2026-12-08T11:43:31-05:00",
+ "actualizado": "2026-12-08T11:46:20-05:00",
  "plantilla": {
   "lugar": "Proyecto Buriticá",
   "departamento": "Departamento de Tribología",
@@ -14755,7 +14755,7 @@
    "codigo": "",
    "lugar": "Proyecto Buriticá",
    "fechaElaboracion": "2024-01-08",
-   "actualizado": "2026-11-25T17:34:20-05:00",
+   "actualizado": "2026-12-08T11:46:20-05:00",
    "imagen": "img/equipos/th430-sandvik.jpg",
    "puntos": [
     {
@@ -14799,7 +14799,7 @@
      "tarea": "Lubricado",
      "intervaloCambio": "2000 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "N/A",
+     "intervaloMuestreo": "1000 H",
      "revisionNivel": ""
     },
     {
@@ -14808,7 +14808,7 @@
      "lubricante": "Chevron Delo Gear LS SAE 80W90",
      "cantidad": "17",
      "tarea": "Lubricado",
-     "intervaloCambio": "500 H",
+     "intervaloCambio": "1000 H",
      "metodo": "Manual",
      "intervaloMuestreo": "500 H",
      "revisionNivel": ""
@@ -14821,7 +14821,7 @@
      "tarea": "Lubricado",
      "intervaloCambio": "1000 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "N/A",
+     "intervaloMuestreo": "500 H",
      "revisionNivel": ""
     },
     {
@@ -14877,7 +14877,7 @@
    "codigo": "",
    "lugar": "Proyecto Buriticá",
    "fechaElaboracion": "2024-01-08",
-   "actualizado": "2026-11-25T17:35:47-05:00",
+   "actualizado": "2026-12-08T11:46:20-05:00",
    "imagen": "img/equipos/th430-sandvik.jpg",
    "puntos": [
     {
@@ -14921,7 +14921,7 @@
      "tarea": "Lubricado",
      "intervaloCambio": "2000 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "N/A",
+     "intervaloMuestreo": "1000 H",
      "revisionNivel": ""
     },
     {
@@ -14930,7 +14930,7 @@
      "lubricante": "Chevron Delo Gear LS SAE 80W90",
      "cantidad": "17",
      "tarea": "Lubricado",
-     "intervaloCambio": "500 H",
+     "intervaloCambio": "1000 H",
      "metodo": "Manual",
      "intervaloMuestreo": "500 H",
      "revisionNivel": ""
@@ -14943,7 +14943,7 @@
      "tarea": "Lubricado",
      "intervaloCambio": "1000 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "N/A",
+     "intervaloMuestreo": "500 H",
      "revisionNivel": ""
     },
     {
@@ -14999,7 +14999,7 @@
    "codigo": "",
    "lugar": "Proyecto Buriticá",
    "fechaElaboracion": "2024-01-08",
-   "actualizado": "2026-11-25T17:36:39-05:00",
+   "actualizado": "2026-12-08T11:46:20-05:00",
    "imagen": "img/equipos/th430-sandvik.jpg",
    "puntos": [
     {
@@ -15043,7 +15043,7 @@
      "tarea": "Lubricado",
      "intervaloCambio": "2000 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "N/A",
+     "intervaloMuestreo": "1000 H",
      "revisionNivel": ""
     },
     {
@@ -15052,7 +15052,7 @@
      "lubricante": "Chevron Delo Gear LS SAE 80W90",
      "cantidad": "17",
      "tarea": "Lubricado",
-     "intervaloCambio": "500 H",
+     "intervaloCambio": "1000 H",
      "metodo": "Manual",
      "intervaloMuestreo": "500 H",
      "revisionNivel": ""
@@ -15065,7 +15065,7 @@
      "tarea": "Lubricado",
      "intervaloCambio": "1000 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "N/A",
+     "intervaloMuestreo": "500 H",
      "revisionNivel": ""
     },
     {
