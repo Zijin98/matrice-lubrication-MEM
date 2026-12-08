@@ -1,6 +1,6 @@
 {
  "esquema": 2,
- "actualizado": "2026-12-08T11:51:15-05:00",
+ "actualizado": "2026-12-08T11:54:31-05:00",
  "plantilla": {
   "lugar": "Proyecto Buriticá",
   "departamento": "Departamento de Tribología",
@@ -5683,7 +5683,7 @@
    "codigo": "",
    "lugar": "Proyecto Buriticá",
    "fechaElaboracion": "2024-01-08",
-   "actualizado": "2026-11-14T15:46:50-05:00",
+   "actualizado": "2026-12-08T11:54:31-05:00",
    "imagen": "img/equipos/bolter-ds311-3.jpg",
    "puntos": [
     {
@@ -5692,9 +5692,9 @@
      "lubricante": "Chevron Delo 400 XLE SB SAE 15W40",
      "cantidad": "4,1",
      "tarea": "Lubricado",
-     "intervaloCambio": "500 H",
+     "intervaloCambio": "125 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "250 H",
+     "intervaloMuestreo": "125 H",
      "revisionNivel": ""
     },
     {
@@ -5703,7 +5703,7 @@
      "lubricante": "Chevron Hydraulic Oil AW-M 68",
      "cantidad": "60,8",
      "tarea": "Lubricado",
-     "intervaloCambio": "1000 H",
+     "intervaloCambio": "2000 H",
      "metodo": "Manual",
      "intervaloMuestreo": "1000 H",
      "revisionNivel": ""
@@ -5716,7 +5716,7 @@
      "tarea": "Lubricado",
      "intervaloCambio": "500 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "500 H",
+     "intervaloMuestreo": "250 H",
      "revisionNivel": ""
     },
     {
@@ -5727,7 +5727,7 @@
      "tarea": "Lubricado",
      "intervaloCambio": "500 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "500 H",
+     "intervaloMuestreo": "250 H",
      "revisionNivel": ""
     },
     {
@@ -5738,7 +5738,7 @@
      "tarea": "Lubricado",
      "intervaloCambio": "500 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "N/A",
+     "intervaloMuestreo": "250 H",
      "revisionNivel": ""
     },
     {
@@ -5805,7 +5805,7 @@
    "codigo": "",
    "lugar": "Proyecto Buriticá",
    "fechaElaboracion": "2024-01-08",
-   "actualizado": "2026-11-11T11:47:35-05:00",
+   "actualizado": "2026-12-08T11:54:31-05:00",
    "imagen": "img/equipos/bolter-ds311-3.jpg",
    "puntos": [
     {
@@ -5814,9 +5814,9 @@
      "lubricante": "Chevron Delo 400 XLE SB SAE 15W40",
      "cantidad": "4,1",
      "tarea": "Lubricado",
-     "intervaloCambio": "500 H",
+     "intervaloCambio": "125 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "250 H",
+     "intervaloMuestreo": "125 H",
      "revisionNivel": ""
     },
     {
@@ -5825,7 +5825,7 @@
      "lubricante": "Chevron Hydraulic Oil AW-M 68",
      "cantidad": "60,8",
      "tarea": "Lubricado",
-     "intervaloCambio": "1000 H",
+     "intervaloCambio": "2000 H",
      "metodo": "Manual",
      "intervaloMuestreo": "1000 H",
      "revisionNivel": ""
@@ -5838,7 +5838,7 @@
      "tarea": "Lubricado",
      "intervaloCambio": "500 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "500 H",
+     "intervaloMuestreo": "250 H",
      "revisionNivel": ""
     },
     {
@@ -5849,7 +5849,7 @@
      "tarea": "Lubricado",
      "intervaloCambio": "500 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "500 H",
+     "intervaloMuestreo": "250 H",
      "revisionNivel": ""
     },
     {
@@ -5860,7 +5860,7 @@
      "tarea": "Lubricado",
      "intervaloCambio": "500 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "N/A",
+     "intervaloMuestreo": "250 H",
      "revisionNivel": ""
     },
     {
@@ -5927,7 +5927,7 @@
    "codigo": "",
    "lugar": "Proyecto Buriticá",
    "fechaElaboracion": "2024-01-08",
-   "actualizado": "2026-11-11T11:51:07-05:00",
+   "actualizado": "2026-12-08T11:54:31-05:00",
    "imagen": "img/equipos/bolter-ds311-3.jpg",
    "puntos": [
     {
@@ -5936,9 +5936,9 @@
      "lubricante": "Chevron Delo 400 XLE SB SAE 15W40",
      "cantidad": "4,1",
      "tarea": "Lubricado",
-     "intervaloCambio": "500 H",
+     "intervaloCambio": "125 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "250 H",
+     "intervaloMuestreo": "125 H",
      "revisionNivel": ""
     },
     {
@@ -5947,7 +5947,7 @@
      "lubricante": "Chevron Hydraulic Oil AW-M 68",
      "cantidad": "60,8",
      "tarea": "Lubricado",
-     "intervaloCambio": "1000 H",
+     "intervaloCambio": "2000 H",
      "metodo": "Manual",
      "intervaloMuestreo": "1000 H",
      "revisionNivel": ""
@@ -5960,7 +5960,7 @@
      "tarea": "Lubricado",
      "intervaloCambio": "500 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "500 H",
+     "intervaloMuestreo": "250 H",
      "revisionNivel": ""
     },
     {
@@ -5971,7 +5971,7 @@
      "tarea": "Lubricado",
      "intervaloCambio": "500 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "500 H",
+     "intervaloMuestreo": "250 H",
      "revisionNivel": ""
     },
     {
@@ -5982,7 +5982,7 @@
      "tarea": "Lubricado",
      "intervaloCambio": "500 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "N/A",
+     "intervaloMuestreo": "250 H",
      "revisionNivel": ""
     },
     {
@@ -6049,7 +6049,7 @@
    "codigo": "",
    "lugar": "Proyecto Buriticá",
    "fechaElaboracion": "2024-01-08",
-   "actualizado": "2026-11-11T11:53:00-05:00",
+   "actualizado": "2026-12-08T11:54:31-05:00",
    "imagen": "img/equipos/bolter-ds311-3.jpg",
    "puntos": [
     {
@@ -6058,9 +6058,9 @@
      "lubricante": "Chevron Delo 400 XLE SB SAE 15W40",
      "cantidad": "4,1",
      "tarea": "Lubricado",
-     "intervaloCambio": "500 H",
+     "intervaloCambio": "125 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "250 H",
+     "intervaloMuestreo": "125 H",
      "revisionNivel": ""
     },
     {
@@ -6069,7 +6069,7 @@
      "lubricante": "Chevron Hydraulic Oil AW-M 68",
      "cantidad": "60,8",
      "tarea": "Lubricado",
-     "intervaloCambio": "1000 H",
+     "intervaloCambio": "2000 H",
      "metodo": "Manual",
      "intervaloMuestreo": "1000 H",
      "revisionNivel": ""
@@ -6082,7 +6082,7 @@
      "tarea": "Lubricado",
      "intervaloCambio": "500 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "500 H",
+     "intervaloMuestreo": "250 H",
      "revisionNivel": ""
     },
     {
@@ -6093,7 +6093,7 @@
      "tarea": "Lubricado",
      "intervaloCambio": "500 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "500 H",
+     "intervaloMuestreo": "250 H",
      "revisionNivel": ""
     },
     {
@@ -6104,7 +6104,7 @@
      "tarea": "Lubricado",
      "intervaloCambio": "500 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "N/A",
+     "intervaloMuestreo": "250 H",
      "revisionNivel": ""
     },
     {
@@ -6171,7 +6171,7 @@
    "codigo": "",
    "lugar": "Proyecto Buriticá",
    "fechaElaboracion": "2024-01-08",
-   "actualizado": "2026-11-11T11:54:22-05:00",
+   "actualizado": "2026-12-08T11:54:31-05:00",
    "imagen": "img/equipos/bolter-ds311-3.jpg",
    "puntos": [
     {
@@ -6180,9 +6180,9 @@
      "lubricante": "Chevron Delo 400 XLE SB SAE 15W40",
      "cantidad": "4,1",
      "tarea": "Lubricado",
-     "intervaloCambio": "500 H",
+     "intervaloCambio": "125 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "250 H",
+     "intervaloMuestreo": "125 H",
      "revisionNivel": ""
     },
     {
@@ -6191,7 +6191,7 @@
      "lubricante": "Chevron Hydraulic Oil AW-M 68",
      "cantidad": "60,8",
      "tarea": "Lubricado",
-     "intervaloCambio": "1000 H",
+     "intervaloCambio": "2000 H",
      "metodo": "Manual",
      "intervaloMuestreo": "1000 H",
      "revisionNivel": ""
@@ -6204,7 +6204,7 @@
      "tarea": "Lubricado",
      "intervaloCambio": "500 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "500 H",
+     "intervaloMuestreo": "250 H",
      "revisionNivel": ""
     },
     {
@@ -6215,7 +6215,7 @@
      "tarea": "Lubricado",
      "intervaloCambio": "500 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "500 H",
+     "intervaloMuestreo": "250 H",
      "revisionNivel": ""
     },
     {
@@ -6226,7 +6226,7 @@
      "tarea": "Lubricado",
      "intervaloCambio": "500 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "N/A",
+     "intervaloMuestreo": "250 H",
      "revisionNivel": ""
     },
     {
