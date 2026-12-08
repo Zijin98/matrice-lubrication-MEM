@@ -1,6 +1,6 @@
 {
  "esquema": 2,
- "actualizado": "2026-12-08T11:46:20-05:00",
+ "actualizado": "2026-12-08T11:49:58-05:00",
  "plantilla": {
   "lugar": "Proyecto Buriticá",
   "departamento": "Departamento de Tribología",
@@ -15121,7 +15121,7 @@
    "codigo": "",
    "lugar": "Proyecto Buriticá",
    "fechaElaboracion": "2024-01-08",
-   "actualizado": "2026-11-12T14:16:19-05:00",
+   "actualizado": "2026-12-08T11:49:58-05:00",
    "imagen": "img/equipos/th540-sandvik.jpg",
    "puntos": [
     {
@@ -15130,9 +15130,9 @@
      "lubricante": "Chevron Delo 400 XLE SB SAE 15W40",
      "cantidad": "16,7",
      "tarea": "Lubricado",
-     "intervaloCambio": "250 H",
+     "intervaloCambio": "500 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "125 H",
+     "intervaloMuestreo": "250 H",
      "revisionNivel": ""
     },
     {
@@ -15141,9 +15141,9 @@
      "lubricante": "Chevron Delo TORQFORCE SAE 30",
      "cantidad": "22,5",
      "tarea": "Lubricado",
-     "intervaloCambio": "500 H",
+     "intervaloCambio": "1000 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "250 H",
+     "intervaloMuestreo": "500 H",
      "revisionNivel": ""
     },
     {
@@ -15152,9 +15152,9 @@
      "lubricante": "Chevron Hydraulic Oil AW-M 68",
      "cantidad": "60",
      "tarea": "Lubricado",
-     "intervaloCambio": "4000 H",
+     "intervaloCambio": "2000 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "2000 H",
+     "intervaloMuestreo": "1000 H",
      "revisionNivel": ""
     },
     {
@@ -15163,9 +15163,9 @@
      "lubricante": "Chevron Hydraulic Oil AW-M 68",
      "cantidad": "26,6",
      "tarea": "Lubricado",
-     "intervaloCambio": "4000 H",
+     "intervaloCambio": "2000 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "N/A",
+     "intervaloMuestreo": "1000 H",
      "revisionNivel": ""
     },
     {
@@ -15196,7 +15196,7 @@
      "lubricante": "Chevron ELC Antifreeze",
      "cantidad": "N/A",
      "tarea": "Lubricado",
-     "intervaloCambio": "2000 H",
+     "intervaloCambio": "8000 H",
      "metodo": "Manual",
      "intervaloMuestreo": "N/A",
      "revisionNivel": ""
@@ -15239,22 +15239,22 @@
   },
   {
    "id": "T102",
-   "activo": "TH540 SANDVIK i",
+   "activo": "TH540 SANDVIK",
    "codigo": "",
    "lugar": "Proyecto Buriticá",
    "fechaElaboracion": "2024-01-08",
-   "actualizado": "2026-11-12T14:18:35-05:00",
-   "imagen": "img/equipos/th540-sandvik-i.jpg",
+   "actualizado": "2026-12-08T11:49:58-05:00",
+   "imagen": "img/equipos/th540-sandvik.jpg",
    "puntos": [
     {
      "componente": "MOTOR",
      "codigoLIS": "CK4-15W40-B-G3",
      "lubricante": "Chevron Delo 400 XLE SB SAE 15W40",
-     "cantidad": "12,6",
+     "cantidad": "16,7",
      "tarea": "Lubricado",
-     "intervaloCambio": "250 H",
+     "intervaloCambio": "500 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "125 H",
+     "intervaloMuestreo": "250 H",
      "revisionNivel": ""
     },
     {
@@ -15263,9 +15263,9 @@
      "lubricante": "Chevron Delo TORQFORCE SAE 30",
      "cantidad": "22,5",
      "tarea": "Lubricado",
-     "intervaloCambio": "500 H",
+     "intervaloCambio": "1000 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "250 H",
+     "intervaloMuestreo": "500 H",
      "revisionNivel": ""
     },
     {
@@ -15274,9 +15274,9 @@
      "lubricante": "Chevron Hydraulic Oil AW-M 68",
      "cantidad": "60",
      "tarea": "Lubricado",
-     "intervaloCambio": "4000 H",
+     "intervaloCambio": "2000 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "2000 H",
+     "intervaloMuestreo": "1000 H",
      "revisionNivel": ""
     },
     {
@@ -15285,9 +15285,9 @@
      "lubricante": "Chevron Hydraulic Oil AW-M 68",
      "cantidad": "26,6",
      "tarea": "Lubricado",
-     "intervaloCambio": "4000 H",
+     "intervaloCambio": "2000 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "N/A",
+     "intervaloMuestreo": "1000 H",
      "revisionNivel": ""
     },
     {
@@ -15318,7 +15318,7 @@
      "lubricante": "Chevron ELC Antifreeze",
      "cantidad": "N/A",
      "tarea": "Lubricado",
-     "intervaloCambio": "2000 h",
+     "intervaloCambio": "8000 H",
      "metodo": "Manual",
      "intervaloMuestreo": "N/A",
      "revisionNivel": ""
