@@ -1,6 +1,6 @@
 {
  "esquema": 2,
- "actualizado": "2026-12-09T16:42:57-05:00",
+ "actualizado": "2026-12-09T16:43:36-05:00",
  "plantilla": {
   "lugar": "Proyecto Buriticá",
   "departamento": "Departamento de Tribología",
@@ -16690,7 +16690,7 @@
    "codigo": "",
    "lugar": "Proyecto Buriticá",
    "fechaElaboracion": "2024-01-08",
-   "actualizado": "2026-12-09T16:37:01-05:00",
+   "actualizado": "2026-12-09T16:43:36-05:00",
    "imagen": "img/equipos/cat-retro-420f2.jpg",
    "puntos": [
     {
@@ -16792,7 +16792,7 @@
    "equipo": "RE003",
    "descripcion": "BACKHOE WB97R-5E0 KOMATSU RE003",
    "modelo": "WB97R-5E0",
-   "flota": "Excavator",
+   "flota": "Backhoe",
    "plantilla": "komatsu-wb97r"
   },
   {
