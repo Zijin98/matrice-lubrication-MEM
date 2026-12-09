@@ -1,6 +1,6 @@
 {
  "esquema": 2,
- "actualizado": "2026-12-09T15:14:58-05:00",
+ "actualizado": "2026-12-09T15:17:23-05:00",
  "plantilla": {
   "lugar": "Proyecto Buriticá",
   "departamento": "Departamento de Tribología",
@@ -735,7 +735,7 @@
    "codigo": "",
    "lugar": "Proyecto Buriticá",
    "fechaElaboracion": "2024-01-08",
-   "actualizado": "2026-12-09T15:14:58-05:00",
+   "actualizado": "2026-12-09T15:17:23-05:00",
    "imagen": "img/equipos/dieci-zeus-37-8.jpg",
    "puntos": [
     {
@@ -813,10 +813,6 @@
     {
      "nombre": "Chevron randon HD ISO 46",
      "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=326122&docFormat=PDF"
-    },
-    {
-     "nombre": "Chevron Delo TORQFORCE SAE 30",
-     "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=431199&docFormat=PDF"
     },
     {
      "nombre": "Chevron 1000 THF",
@@ -850,7 +846,7 @@
    "codigo": "",
    "lugar": "Proyecto Buriticá",
    "fechaElaboracion": "2024-01-08",
-   "actualizado": "2026-12-09T15:14:58-05:00",
+   "actualizado": "2026-12-09T15:17:23-05:00",
    "imagen": "img/equipos/dieci-zeus-37-8.jpg",
    "puntos": [
     {
@@ -928,10 +924,6 @@
     {
      "nombre": "Chevron randon HD ISO 46",
      "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=326122&docFormat=PDF"
-    },
-    {
-     "nombre": "Chevron Delo TORQFORCE SAE 30",
-     "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=431199&docFormat=PDF"
     },
     {
      "nombre": "Chevron 1000 THF",
@@ -17108,7 +17100,7 @@
    "codigo": "",
    "lugar": "Proyecto Buriticá",
    "fechaElaboracion": "2024-01-08",
-   "actualizado": "2026-12-09T15:14:58-05:00",
+   "actualizado": "2026-12-09T15:17:23-05:00",
    "imagen": "img/equipos/dieci-zeus-37-8.jpg",
    "puntos": [
     {
@@ -17186,10 +17178,6 @@
     {
      "nombre": "Chevron randon HD ISO 46",
      "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=326122&docFormat=PDF"
-    },
-    {
-     "nombre": "Chevron Delo TORQFORCE SAE 30",
-     "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=431199&docFormat=PDF"
     },
     {
      "nombre": "Chevron 1000 THF",
@@ -17223,7 +17211,7 @@
    "codigo": "",
    "lugar": "Proyecto Buriticá",
    "fechaElaboracion": "2024-01-08",
-   "actualizado": "2026-12-09T15:14:58-05:00",
+   "actualizado": "2026-12-09T15:17:23-05:00",
    "imagen": "img/equipos/dieci-zeus-37-8.jpg",
    "puntos": [
     {
@@ -17301,10 +17289,6 @@
     {
      "nombre": "Chevron randon HD ISO 46",
      "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=326122&docFormat=PDF"
-    },
-    {
-     "nombre": "Chevron Delo TORQFORCE SAE 30",
-     "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=431199&docFormat=PDF"
     },
     {
      "nombre": "Chevron 1000 THF",
