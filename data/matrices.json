@@ -1,6 +1,6 @@
 {
  "esquema": 2,
- "actualizado": "2026-12-09T13:50:41-05:00",
+ "actualizado": "2026-12-09T13:53:45-05:00",
  "plantilla": {
   "lugar": "Proyecto Buriticá",
   "departamento": "Departamento de Tribología",
@@ -11915,7 +11915,7 @@
    "codigo": "",
    "lugar": "Proyecto Buriticá",
    "fechaElaboracion": "2024-01-08",
-   "actualizado": "2026-12-09T13:50:41-05:00",
+   "actualizado": "2026-12-09T13:53:45-05:00",
    "imagen": "img/equipos/simba-1254.jpg",
    "puntos": [
     {
@@ -11995,16 +11995,16 @@
      "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=412567&docFormat=PDF"
     },
     {
-     "nombre": "Chevron Delo Gear LS SAE 80W90",
-     "url": "https://cglapps.chevron.com/sdspds/PDSDetailPage.aspx?docDataId=515698&docFormat=PDF"
-    },
-    {
      "nombre": "Chevron cetus PAO ISO 46",
      "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=395532&docFormat=PDF"
     },
     {
      "nombre": "Chevron ELC Antifreeze",
      "url": "https://cglapps.chevron.com/sdspds/PDSDetailPage.aspx?docDataId=76886&docFormat=PDF"
+    },
+    {
+     "nombre": "Chevron Delo Gear EP SAE 85W140",
+     "url": "https://cglapps.chevron.com/sdspds/PDSDetailPage.aspx?docDataId=486923&docFormat=PDF"
     }
    ],
    "advertencia": "Por favor recordar usar los implementos de seguridad, los aceites y grasas calientes pueden causar quemaduras y heridas graves durante la manipulación de relubricado. Se recomienda realizar mantenimientos preventivos para observar el funcionamiento tribológico, detectar taponamientos o alzas de temperatura en el sistema. Recordar la importancia de la buena estibación y limpieza de los implementos de lubricación. Se recomienda suministrar esta ficha de lubricación al OEM para su aprobación de garantía. Antes de accionar los equipos se debe verificar los niveles. LAS GRÁFICAS DE PUNTOS DE LUBRICACIÓN PUEDEN VARIAR DESDE EL MANUAL VS IN SITU, POR ENDE EL LUBRICADOR Y JEFE DE LUBRICADORES DEBEN VERIFICAR EN CAMPO LOS PUNTOS DE LUBRICADO.",
@@ -12030,7 +12030,7 @@
    "codigo": "",
    "lugar": "Proyecto Buriticá",
    "fechaElaboracion": "2024-01-08",
-   "actualizado": "2026-12-09T13:50:41-05:00",
+   "actualizado": "2026-12-09T13:53:45-05:00",
    "imagen": "img/equipos/simba-1254.jpg",
    "puntos": [
     {
@@ -12110,16 +12110,16 @@
      "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=412567&docFormat=PDF"
     },
     {
-     "nombre": "Chevron Delo Gear LS SAE 80W90",
-     "url": "https://cglapps.chevron.com/sdspds/PDSDetailPage.aspx?docDataId=515698&docFormat=PDF"
-    },
-    {
      "nombre": "Chevron cetus PAO ISO 46",
      "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=395532&docFormat=PDF"
     },
     {
      "nombre": "Chevron ELC Antifreeze",
      "url": "https://cglapps.chevron.com/sdspds/PDSDetailPage.aspx?docDataId=76886&docFormat=PDF"
+    },
+    {
+     "nombre": "Chevron Delo Gear EP SAE 85W140",
+     "url": "https://cglapps.chevron.com/sdspds/PDSDetailPage.aspx?docDataId=486923&docFormat=PDF"
     }
    ],
    "advertencia": "Por favor recordar usar los implementos de seguridad, los aceites y grasas calientes pueden causar quemaduras y heridas graves durante la manipulación de relubricado. Se recomienda realizar mantenimientos preventivos para observar el funcionamiento tribológico, detectar taponamientos o alzas de temperatura en el sistema. Recordar la importancia de la buena estibación y limpieza de los implementos de lubricación. Se recomienda suministrar esta ficha de lubricación al OEM para su aprobación de garantía. Antes de accionar los equipos se debe verificar los niveles. LAS GRÁFICAS DE PUNTOS DE LUBRICACIÓN PUEDEN VARIAR DESDE EL MANUAL VS IN SITU, POR ENDE EL LUBRICADOR Y JEFE DE LUBRICADORES DEBEN VERIFICAR EN CAMPO LOS PUNTOS DE LUBRICADO.",
@@ -12145,7 +12145,7 @@
    "codigo": "",
    "lugar": "Proyecto Buriticá",
    "fechaElaboracion": "2024-01-08",
-   "actualizado": "2026-12-09T13:50:41-05:00",
+   "actualizado": "2026-12-09T13:53:45-05:00",
    "imagen": "img/equipos/simba-1254.jpg",
    "puntos": [
     {
@@ -12225,16 +12225,16 @@
      "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=412567&docFormat=PDF"
     },
     {
-     "nombre": "Chevron Delo Gear LS SAE 80W90",
-     "url": "https://cglapps.chevron.com/sdspds/PDSDetailPage.aspx?docDataId=515698&docFormat=PDF"
-    },
-    {
      "nombre": "Chevron cetus PAO ISO 46",
      "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=395532&docFormat=PDF"
     },
     {
      "nombre": "Chevron ELC Antifreeze",
      "url": "https://cglapps.chevron.com/sdspds/PDSDetailPage.aspx?docDataId=76886&docFormat=PDF"
+    },
+    {
+     "nombre": "Chevron Delo Gear EP SAE 85W140",
+     "url": "https://cglapps.chevron.com/sdspds/PDSDetailPage.aspx?docDataId=486923&docFormat=PDF"
     }
    ],
    "advertencia": "Por favor recordar usar los implementos de seguridad, los aceites y grasas calientes pueden causar quemaduras y heridas graves durante la manipulación de relubricado. Se recomienda realizar mantenimientos preventivos para observar el funcionamiento tribológico, detectar taponamientos o alzas de temperatura en el sistema. Recordar la importancia de la buena estibación y limpieza de los implementos de lubricación. Se recomienda suministrar esta ficha de lubricación al OEM para su aprobación de garantía. Antes de accionar los equipos se debe verificar los niveles. LAS GRÁFICAS DE PUNTOS DE LUBRICACIÓN PUEDEN VARIAR DESDE EL MANUAL VS IN SITU, POR ENDE EL LUBRICADOR Y JEFE DE LUBRICADORES DEBEN VERIFICAR EN CAMPO LOS PUNTOS DE LUBRICADO.",
