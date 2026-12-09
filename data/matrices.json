@@ -1,6 +1,6 @@
 {
  "esquema": 2,
- "actualizado": "2026-12-08T17:14:45-05:00",
+ "actualizado": "2026-12-09T11:09:14-05:00",
  "plantilla": {
   "lugar": "Proyecto Buriticá",
   "departamento": "Departamento de Tribología",
@@ -17223,6 +17223,113 @@
    "modelo": "ZEUS-37",
    "flota": "Telehandler",
    "plantilla": "dieci-zeus-37-8"
+  },
+  {
+   "id": "H015",
+   "equipo": "H015",
+   "descripcion": "TELEHANDLER",
+   "modelo": "ZTH3513",
+   "flota": "SURFACE",
+   "plantilla": "",
+   "activo": "H015 ZOOMLION",
+   "codigo": "",
+   "lugar": "Proyecto Buriticá",
+   "fechaElaboracion": "2026-12-09",
+   "actualizado": "2026-12-09T11:09:14-05:00",
+   "imagen": "",
+   "foto": "img/fotos/h015-zoomlion-mxgbn3pk.jpg",
+   "puntos": [
+    {
+     "componente": "MOTOR",
+     "codigoLIS": "CK4-15W40-B-G3",
+     "lubricante": "Chevron Delo 400 XLE SB SAE 15W40",
+     "cantidad": "",
+     "tarea": "Lubricado",
+     "intervaloCambio": "500",
+     "metodo": "Manual",
+     "intervaloMuestreo": "250",
+     "revisionNivel": ""
+    },
+    {
+     "componente": "TRANSMISIÓN",
+     "codigoLIS": "GL-5-80W90-M-G2",
+     "lubricante": "Chevron Delo Gear EP SAE 80W90",
+     "cantidad": "",
+     "tarea": "Lubricado",
+     "intervaloCambio": "1000",
+     "metodo": "Manual",
+     "intervaloMuestreo": "500",
+     "revisionNivel": ""
+    },
+    {
+     "componente": "DIFERENCIAL DELANTERO",
+     "codigoLIS": "GL5-80W90-M-G2",
+     "lubricante": "Chevron Delo Gear LS SAE 80W90",
+     "cantidad": "",
+     "tarea": "Lubricado",
+     "intervaloCambio": "1000",
+     "metodo": "Manual",
+     "intervaloMuestreo": "500",
+     "revisionNivel": ""
+    },
+    {
+     "componente": "DIFERENCIAL TRASERO",
+     "codigoLIS": "GL5-80W90-M-G2",
+     "lubricante": "Chevron Delo Gear LS SAE 80W90",
+     "cantidad": "",
+     "tarea": "Lubricado",
+     "intervaloCambio": "1000",
+     "metodo": "Manual",
+     "intervaloMuestreo": "250",
+     "revisionNivel": ""
+    },
+    {
+     "componente": "HIDRAULICO",
+     "codigoLIS": "HM-46-M-G2",
+     "lubricante": "Chevron randon HD ISO 46",
+     "cantidad": "38 GL",
+     "tarea": "Lubricado",
+     "intervaloCambio": "2000",
+     "metodo": "Manual",
+     "intervaloMuestreo": "1000",
+     "revisionNivel": ""
+    },
+    {
+     "componente": "MANDOS FINALES",
+     "codigoLIS": "GL-5-80W90-M-G2",
+     "lubricante": "Chevron Delo Gear EP SAE 80W90",
+     "cantidad": "",
+     "tarea": "Lubricado",
+     "intervaloCambio": "1000",
+     "metodo": "Manual",
+     "intervaloMuestreo": "500",
+     "revisionNivel": ""
+    }
+   ],
+   "fichas": [
+    {
+     "nombre": "Chevron Delo 400 XLE SB SAE 15W40",
+     "url": "https://cglapps.chevron.com/MSDSPDS/PDSDetailPage.aspx?docDataId=482303&docFormat=PDF"
+    },
+    {
+     "nombre": "Chevron Delo Gear LS SAE 80W90",
+     "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=516409&docFormat=PDF"
+    },
+    {
+     "nombre": "Chevron randon HD ISO 46",
+     "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=326122&docFormat=PDF"
+    }
+   ],
+   "advertencia": "Por favor recordar usar los implementos de seguridad, los aceites y grasas calientes pueden causar quemaduras y heridas graves durante la manipulación de relubricado. Se recomienda realizar mantenimientos preventivos para observar el funcionamiento tribológico, detectar taponamientos o alzas de temperatura en el sistema. Recordar la importancia de la buena estibación y limpieza de los implementos de lubricación. Se recomienda suministrar esta ficha de lubricación al OEM para su aprobación de garantía. Antes de accionar los equipos se debe verificar los niveles. LAS GRÁFICAS DE PUNTOS DE LUBRICACIÓN PUEDEN VARIAR DESDE EL MANUAL VS IN SITU, POR ENDE EL LUBRICADOR Y JEFE DE LUBRICADORES DEBEN VERIFICAR EN CAMPO LOS PUNTOS DE LUBRICADO.",
+   "primerosAuxilios": {
+    "ojos": "No hacen falta medidas específicas de primeros auxilios. A modo de precaución, quítese los lentes de contacto si los trae puestos y lávese los ojos con agua.",
+    "piel": "No hacen falta medidas específicas de primeros auxilios. A modo de precaución, quítese la ropa y los zapatos si resultan contaminados. Para quitarse la sustancia de la piel, use agua y jabón. Deseche la ropa y los zapatos contaminados o límpielos a cabalidad antes de volverlos a usar.",
+    "ingestion": "No hacen falta medidas específicas de primeros auxilios. No induzca el vómito. A modo de precaución, procure asesoramiento médico inmediato.",
+    "inhalacion": "No hacen falta medidas específicas de primeros auxilios. Si ha sido expuesto a niveles excesivos de la sustancia en el aire, traslade a la persona expuesta al aire fresco. Procure atención médica si sobreviene tos o molestia al respirar.",
+    "nota": "En caso de presencia de síntomas y efectos graves, por favor revisar la ficha de seguridad suministrada al área competente y procure atención médica inmediata."
+   },
+   "incendios": "Use niebla de agua, espuma, materiales químicos secos y dióxido de carbono (CO₂) para extinguir las llamas.",
+   "departamento": "Departamento de Tribología"
   }
  ],
  "ih08": [
