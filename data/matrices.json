@@ -1,6 +1,6 @@
 {
  "esquema": 2,
- "actualizado": "2026-12-09T15:58:51-05:00",
+ "actualizado": "2026-12-09T16:01:28-05:00",
  "plantilla": {
   "lugar": "Proyecto Buriticá",
   "departamento": "Departamento de Tribología",
@@ -16005,7 +16005,7 @@
    "codigo": "",
    "lugar": "Proyecto Buriticá",
    "fechaElaboracion": "2024-01-08",
-   "actualizado": "2026-12-09T15:32:03-05:00",
+   "actualizado": "2026-12-09T16:01:28-05:00",
    "imagen": "img/equipos/tornado-s2.jpg",
    "puntos": [
     {
@@ -16025,18 +16025,18 @@
      "lubricante": "Chevron Hydraulic Oil AW-M 68",
      "cantidad": "63",
      "tarea": "Lubricado",
-     "intervaloCambio": "1000 H",
+     "intervaloCambio": "2000 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "500 H",
+     "intervaloMuestreo": "1000 H",
      "revisionNivel": ""
     },
     {
      "componente": "CAJA REDUCTORA",
      "codigoLIS": "GL5-85W140-M-G2",
-     "lubricante": "Chevron Delo Gear EP-5 SAE 85W140",
+     "lubricante": "Chevron Delo Gear EP SAE 85W140",
      "cantidad": "0,7",
      "tarea": "Lubricado",
-     "intervaloCambio": "500 H",
+     "intervaloCambio": "1000 H",
      "metodo": "Manual",
      "intervaloMuestreo": "500 H",
      "revisionNivel": ""
@@ -16044,18 +16044,18 @@
     {
      "componente": "DIFERENCIALES",
      "codigoLIS": "GL5-85W140-M-G2",
-     "lubricante": "Chevron Delo Gear EP-5 SAE 85W140",
+     "lubricante": "Chevron Delo Gear EP SAE 85W140",
      "cantidad": "1,4",
      "tarea": "Lubricado",
      "intervaloCambio": "500 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "500 H",
+     "intervaloMuestreo": "250 H",
      "revisionNivel": ""
     },
     {
      "componente": "MANDOS FINALES",
      "codigoLIS": "GL5-85W140-M-G2",
-     "lubricante": "Chevron Delo Gear EP-5 SAE 85W140",
+     "lubricante": "Chevron Delo Gear EP SAE 85W140",
      "cantidad": "1,4",
      "tarea": "Lubricado",
      "intervaloCambio": "500 H",
@@ -16069,7 +16069,7 @@
      "lubricante": "Chevron ELC Antifreeze",
      "cantidad": "N/A",
      "tarea": "Lubricado",
-     "intervaloCambio": "2000 H",
+     "intervaloCambio": "8000 H",
      "metodo": "Manual",
      "intervaloMuestreo": "N/A",
      "revisionNivel": ""
@@ -16085,12 +16085,12 @@
      "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=412567&docFormat=PDF"
     },
     {
-     "nombre": "Chevron DELO GEAR EP-5 85W140",
-     "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=486913&docFormat=PDF"
+     "nombre": "Chevron ELC Antifreeze",
+     "url": "https://cglapps.chevron.com/sdspds/PDSDetailPage.aspx?docDataId=76886&docFormat=PDF"
     },
     {
-     "nombre": "Chevron Delo Eli Corrosion Inhibitor",
-     "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=431003&docFormat=PDF"
+     "nombre": "Chevron Delo Gear EP SAE 85W140",
+     "url": "https://cglapps.chevron.com/sdspds/PDSDetailPage.aspx?docDataId=486923&docFormat=PDF"
     }
    ],
    "advertencia": "Por favor recordar usar los implementos de seguridad, los aceites y grasas calientes pueden causar quemaduras y heridas graves durante la manipulación de relubricado. Se recomienda realizar mantenimientos preventivos para observar el funcionamiento tribológico, detectar taponamientos o alzas de temperatura en el sistema. Recordar la importancia de la buena estibación y limpieza de los implementos de lubricación. Se recomienda suministrar esta ficha de lubricación al OEM para su aprobación de garantía. Antes de accionar los equipos se debe verificar los niveles. LAS GRÁFICAS DE PUNTOS DE LUBRICACIÓN PUEDEN VARIAR DESDE EL MANUAL VS IN SITU, POR ENDE EL LUBRICADOR Y JEFE DE LUBRICADORES DEBEN VERIFICAR EN CAMPO LOS PUNTOS DE LUBRICADO.",
@@ -16116,7 +16116,7 @@
    "codigo": "",
    "lugar": "Proyecto Buriticá",
    "fechaElaboracion": "2024-01-08",
-   "actualizado": null,
+   "actualizado": "2026-12-09T16:01:28-05:00",
    "imagen": "img/equipos/tornado-s2.jpg",
    "puntos": [
     {
@@ -16125,9 +16125,9 @@
      "lubricante": "Chevron Delo 400 XLE SB SAE 15W40",
      "cantidad": "2,4",
      "tarea": "Lubricado",
-     "intervaloCambio": "",
+     "intervaloCambio": "500 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "",
+     "intervaloMuestreo": "250 H",
      "revisionNivel": ""
     },
     {
@@ -16136,42 +16136,42 @@
      "lubricante": "Chevron Hydraulic Oil AW-M 68",
      "cantidad": "63",
      "tarea": "Lubricado",
-     "intervaloCambio": "",
+     "intervaloCambio": "2000 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "",
+     "intervaloMuestreo": "1000 H",
      "revisionNivel": ""
     },
     {
      "componente": "CAJA REDUCTORA",
      "codigoLIS": "GL5-85W140-M-G2",
-     "lubricante": "Chevron Delo Gear EP-5 SAE 85W140",
+     "lubricante": "Chevron Delo Gear EP SAE 85W140",
      "cantidad": "0,7",
      "tarea": "Lubricado",
-     "intervaloCambio": "",
+     "intervaloCambio": "1000 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "",
+     "intervaloMuestreo": "500 H",
      "revisionNivel": ""
     },
     {
      "componente": "DIFERENCIALES",
      "codigoLIS": "GL5-85W140-M-G2",
-     "lubricante": "Chevron Delo Gear EP-5 SAE 85W140",
+     "lubricante": "Chevron Delo Gear EP SAE 85W140",
      "cantidad": "1,4",
      "tarea": "Lubricado",
-     "intervaloCambio": "",
+     "intervaloCambio": "500 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "",
+     "intervaloMuestreo": "250 H",
      "revisionNivel": ""
     },
     {
      "componente": "MANDOS FINALES",
      "codigoLIS": "GL5-85W140-M-G2",
-     "lubricante": "Chevron Delo Gear EP-5 SAE 85W140",
+     "lubricante": "Chevron Delo Gear EP SAE 85W140",
      "cantidad": "1,4",
      "tarea": "Lubricado",
-     "intervaloCambio": "",
+     "intervaloCambio": "500 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "",
+     "intervaloMuestreo": "500 H",
      "revisionNivel": ""
     },
     {
@@ -16180,9 +16180,9 @@
      "lubricante": "Chevron ELC Antifreeze",
      "cantidad": "N/A",
      "tarea": "Lubricado",
-     "intervaloCambio": "",
+     "intervaloCambio": "8000 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "",
+     "intervaloMuestreo": "N/A",
      "revisionNivel": ""
     }
    ],
@@ -16196,12 +16196,12 @@
      "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=412567&docFormat=PDF"
     },
     {
-     "nombre": "Chevron DELO GEAR EP-5 85W140",
-     "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=486913&docFormat=PDF"
+     "nombre": "Chevron ELC Antifreeze",
+     "url": "https://cglapps.chevron.com/sdspds/PDSDetailPage.aspx?docDataId=76886&docFormat=PDF"
     },
     {
-     "nombre": "Chevron Delo Eli Corrosion Inhibitor",
-     "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=431003&docFormat=PDF"
+     "nombre": "Chevron Delo Gear EP SAE 85W140",
+     "url": "https://cglapps.chevron.com/sdspds/PDSDetailPage.aspx?docDataId=486923&docFormat=PDF"
     }
    ],
    "advertencia": "Por favor recordar usar los implementos de seguridad, los aceites y grasas calientes pueden causar quemaduras y heridas graves durante la manipulación de relubricado. Se recomienda realizar mantenimientos preventivos para observar el funcionamiento tribológico, detectar taponamientos o alzas de temperatura en el sistema. Recordar la importancia de la buena estibación y limpieza de los implementos de lubricación. Se recomienda suministrar esta ficha de lubricación al OEM para su aprobación de garantía. Antes de accionar los equipos se debe verificar los niveles. LAS GRÁFICAS DE PUNTOS DE LUBRICACIÓN PUEDEN VARIAR DESDE EL MANUAL VS IN SITU, POR ENDE EL LUBRICADOR Y JEFE DE LUBRICADORES DEBEN VERIFICAR EN CAMPO LOS PUNTOS DE LUBRICADO.",
@@ -16227,7 +16227,7 @@
    "codigo": "",
    "lugar": "Proyecto Buriticá",
    "fechaElaboracion": "2024-01-08",
-   "actualizado": null,
+   "actualizado": "2026-12-09T16:01:28-05:00",
    "imagen": "img/equipos/tornado-s2.jpg",
    "puntos": [
     {
@@ -16236,9 +16236,9 @@
      "lubricante": "Chevron Delo 400 XLE SB SAE 15W40",
      "cantidad": "2,4",
      "tarea": "Lubricado",
-     "intervaloCambio": "",
+     "intervaloCambio": "500 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "",
+     "intervaloMuestreo": "250 H",
      "revisionNivel": ""
     },
     {
@@ -16247,42 +16247,42 @@
      "lubricante": "Chevron Hydraulic Oil AW-M 68",
      "cantidad": "63",
      "tarea": "Lubricado",
-     "intervaloCambio": "",
+     "intervaloCambio": "2000 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "",
+     "intervaloMuestreo": "1000 H",
      "revisionNivel": ""
     },
     {
      "componente": "CAJA REDUCTORA",
      "codigoLIS": "GL5-85W140-M-G2",
-     "lubricante": "Chevron Delo Gear EP-5 SAE 85W140",
+     "lubricante": "Chevron Delo Gear EP SAE 85W140",
      "cantidad": "0,7",
      "tarea": "Lubricado",
-     "intervaloCambio": "",
+     "intervaloCambio": "1000 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "",
+     "intervaloMuestreo": "500 H",
      "revisionNivel": ""
     },
     {
      "componente": "DIFERENCIALES",
      "codigoLIS": "GL5-85W140-M-G2",
-     "lubricante": "Chevron Delo Gear EP-5 SAE 85W140",
+     "lubricante": "Chevron Delo Gear EP SAE 85W140",
      "cantidad": "1,4",
      "tarea": "Lubricado",
-     "intervaloCambio": "",
+     "intervaloCambio": "500 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "",
+     "intervaloMuestreo": "250 H",
      "revisionNivel": ""
     },
     {
      "componente": "MANDOS FINALES",
      "codigoLIS": "GL5-85W140-M-G2",
-     "lubricante": "Chevron Delo Gear EP-5 SAE 85W140",
+     "lubricante": "Chevron Delo Gear EP SAE 85W140",
      "cantidad": "1,4",
      "tarea": "Lubricado",
-     "intervaloCambio": "",
+     "intervaloCambio": "500 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "",
+     "intervaloMuestreo": "500 H",
      "revisionNivel": ""
     },
     {
@@ -16291,9 +16291,9 @@
      "lubricante": "Chevron ELC Antifreeze",
      "cantidad": "N/A",
      "tarea": "Lubricado",
-     "intervaloCambio": "",
+     "intervaloCambio": "8000 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "",
+     "intervaloMuestreo": "N/A",
      "revisionNivel": ""
     }
    ],
@@ -16307,12 +16307,12 @@
      "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=412567&docFormat=PDF"
     },
     {
-     "nombre": "Chevron DELO GEAR EP-5 85W140",
-     "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=486913&docFormat=PDF"
+     "nombre": "Chevron ELC Antifreeze",
+     "url": "https://cglapps.chevron.com/sdspds/PDSDetailPage.aspx?docDataId=76886&docFormat=PDF"
     },
     {
-     "nombre": "Chevron Delo Eli Corrosion Inhibitor",
-     "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=431003&docFormat=PDF"
+     "nombre": "Chevron Delo Gear EP SAE 85W140",
+     "url": "https://cglapps.chevron.com/sdspds/PDSDetailPage.aspx?docDataId=486923&docFormat=PDF"
     }
    ],
    "advertencia": "Por favor recordar usar los implementos de seguridad, los aceites y grasas calientes pueden causar quemaduras y heridas graves durante la manipulación de relubricado. Se recomienda realizar mantenimientos preventivos para observar el funcionamiento tribológico, detectar taponamientos o alzas de temperatura en el sistema. Recordar la importancia de la buena estibación y limpieza de los implementos de lubricación. Se recomienda suministrar esta ficha de lubricación al OEM para su aprobación de garantía. Antes de accionar los equipos se debe verificar los niveles. LAS GRÁFICAS DE PUNTOS DE LUBRICACIÓN PUEDEN VARIAR DESDE EL MANUAL VS IN SITU, POR ENDE EL LUBRICADOR Y JEFE DE LUBRICADORES DEBEN VERIFICAR EN CAMPO LOS PUNTOS DE LUBRICADO.",
@@ -16338,7 +16338,7 @@
    "codigo": "",
    "lugar": "Proyecto Buriticá",
    "fechaElaboracion": "2024-01-08",
-   "actualizado": null,
+   "actualizado": "2026-12-09T16:01:28-05:00",
    "imagen": "img/equipos/tornado-s2.jpg",
    "puntos": [
     {
@@ -16347,9 +16347,9 @@
      "lubricante": "Chevron Delo 400 XLE SB SAE 15W40",
      "cantidad": "2,4",
      "tarea": "Lubricado",
-     "intervaloCambio": "",
+     "intervaloCambio": "500 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "",
+     "intervaloMuestreo": "250 H",
      "revisionNivel": ""
     },
     {
@@ -16358,42 +16358,42 @@
      "lubricante": "Chevron Hydraulic Oil AW-M 68",
      "cantidad": "63",
      "tarea": "Lubricado",
-     "intervaloCambio": "",
+     "intervaloCambio": "2000 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "",
+     "intervaloMuestreo": "1000 H",
      "revisionNivel": ""
     },
     {
      "componente": "CAJA REDUCTORA",
      "codigoLIS": "GL5-85W140-M-G2",
-     "lubricante": "Chevron Delo Gear EP-5 SAE 85W140",
+     "lubricante": "Chevron Delo Gear EP SAE 85W140",
      "cantidad": "0,7",
      "tarea": "Lubricado",
-     "intervaloCambio": "",
+     "intervaloCambio": "1000 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "",
+     "intervaloMuestreo": "500 H",
      "revisionNivel": ""
     },
     {
      "componente": "DIFERENCIALES",
      "codigoLIS": "GL5-85W140-M-G2",
-     "lubricante": "Chevron Delo Gear EP-5 SAE 85W140",
+     "lubricante": "Chevron Delo Gear EP SAE 85W140",
      "cantidad": "1,4",
      "tarea": "Lubricado",
-     "intervaloCambio": "",
+     "intervaloCambio": "500 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "",
+     "intervaloMuestreo": "250 H",
      "revisionNivel": ""
     },
     {
      "componente": "MANDOS FINALES",
      "codigoLIS": "GL5-85W140-M-G2",
-     "lubricante": "Chevron Delo Gear EP-5 SAE 85W140",
+     "lubricante": "Chevron Delo Gear EP SAE 85W140",
      "cantidad": "1,4",
      "tarea": "Lubricado",
-     "intervaloCambio": "",
+     "intervaloCambio": "500 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "",
+     "intervaloMuestreo": "500 H",
      "revisionNivel": ""
     },
     {
@@ -16402,9 +16402,9 @@
      "lubricante": "Chevron ELC Antifreeze",
      "cantidad": "N/A",
      "tarea": "Lubricado",
-     "intervaloCambio": "",
+     "intervaloCambio": "8000 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "",
+     "intervaloMuestreo": "N/A",
      "revisionNivel": ""
     }
    ],
@@ -16418,12 +16418,12 @@
      "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=412567&docFormat=PDF"
     },
     {
-     "nombre": "Chevron DELO GEAR EP-5 85W140",
-     "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=486913&docFormat=PDF"
+     "nombre": "Chevron ELC Antifreeze",
+     "url": "https://cglapps.chevron.com/sdspds/PDSDetailPage.aspx?docDataId=76886&docFormat=PDF"
     },
     {
-     "nombre": "Chevron Delo Eli Corrosion Inhibitor",
-     "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=431003&docFormat=PDF"
+     "nombre": "Chevron Delo Gear EP SAE 85W140",
+     "url": "https://cglapps.chevron.com/sdspds/PDSDetailPage.aspx?docDataId=486923&docFormat=PDF"
     }
    ],
    "advertencia": "Por favor recordar usar los implementos de seguridad, los aceites y grasas calientes pueden causar quemaduras y heridas graves durante la manipulación de relubricado. Se recomienda realizar mantenimientos preventivos para observar el funcionamiento tribológico, detectar taponamientos o alzas de temperatura en el sistema. Recordar la importancia de la buena estibación y limpieza de los implementos de lubricación. Se recomienda suministrar esta ficha de lubricación al OEM para su aprobación de garantía. Antes de accionar los equipos se debe verificar los niveles. LAS GRÁFICAS DE PUNTOS DE LUBRICACIÓN PUEDEN VARIAR DESDE EL MANUAL VS IN SITU, POR ENDE EL LUBRICADOR Y JEFE DE LUBRICADORES DEBEN VERIFICAR EN CAMPO LOS PUNTOS DE LUBRICADO.",
