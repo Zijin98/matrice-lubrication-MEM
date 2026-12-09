@@ -1,6 +1,6 @@
 {
  "esquema": 2,
- "actualizado": "2026-12-09T16:22:32-05:00",
+ "actualizado": "2026-12-09T16:34:14-05:00",
  "plantilla": {
   "lugar": "Proyecto Buriticá",
   "departamento": "Departamento de Tribología",
@@ -16815,7 +16815,7 @@
    "codigo": "",
    "lugar": "Proyecto Buriticá",
    "fechaElaboracion": "2025-07-13",
-   "actualizado": null,
+   "actualizado": "2026-12-09T16:34:14-05:00",
    "imagen": "img/equipos/xc870br-1-re004.jpg",
    "puntos": [
     {
@@ -16870,7 +16870,7 @@
      "tarea": "Lubricado",
      "intervaloCambio": "1000 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "1000 H",
+     "intervaloMuestreo": "500 H",
      "revisionNivel": ""
     },
     {
@@ -16879,7 +16879,7 @@
      "lubricante": "Chevron ELC Antifreeze",
      "cantidad": "N/A",
      "tarea": "Lubricado",
-     "intervaloCambio": "",
+     "intervaloCambio": "8000 H",
      "metodo": "Manual",
      "intervaloMuestreo": "",
      "revisionNivel": ""
@@ -16891,16 +16891,20 @@
      "url": "https://cglapps.chevron.com/MSDSPDS/PDSDetailPage.aspx?docDataId=482303&docFormat=PDF"
     },
     {
-     "nombre": "Chevron 1000 THF",
-     "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=77322&docFormat=PDF"
-    },
-    {
      "nombre": "Chevron AW- ISO 68",
      "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=412567&docFormat=PDF"
     },
     {
-     "nombre": "Chevron Delo Eli Corrosion Inhibitor",
-     "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=431003&docFormat=PDF"
+     "nombre": "Chevron ELC Antifreeze",
+     "url": "https://cglapps.chevron.com/sdspds/PDSDetailPage.aspx?docDataId=76886&docFormat=PDF"
+    },
+    {
+     "nombre": "Chevron 1000 THF",
+     "url": "https://cglapps.chevron.com/sdspds/PDSDetailPage.aspx?docDataId=77322&docFormat=PDF"
+    },
+    {
+     "nombre": "Chevron Delo Gear LS SAE 80W90",
+     "url": "https://cglapps.chevron.com/sdspds/PDSDetailPage.aspx?docDataId=515698&docFormat=PDF"
     }
    ],
    "advertencia": "Por favor recordar usar los implementos de seguridad, los aceites y grasas calientes pueden causar quemaduras y heridas graves durante la manipulación de relubricado. Se recomienda realizar mantenimientos preventivos para observar el funcionamiento tribológico, detectar taponamientos o alzas de temperatura en el sistema. Recordar la importancia de la buena estibación y limpieza de los implementos de lubricación. Se recomienda suministrar esta ficha de lubricación al OEM para su aprobación de garantía. Antes de accionar los equipos se debe verificar los niveles. LAS GRÁFICAS DE PUNTOS DE LUBRICACIÓN PUEDEN VARIAR DESDE EL MANUAL VS IN SITU, POR ENDE EL LUBRICADOR Y JEFE DE LUBRICADORES DEBEN VERIFICAR EN CAMPO LOS PUNTOS DE LUBRICADO.",
@@ -16926,7 +16930,7 @@
    "codigo": "",
    "lugar": "Proyecto Buriticá",
    "fechaElaboracion": "2025-07-13",
-   "actualizado": null,
+   "actualizado": "2026-12-09T16:34:14-05:00",
    "imagen": "img/equipos/xc870br-1-re004.jpg",
    "puntos": [
     {
@@ -16981,7 +16985,7 @@
      "tarea": "Lubricado",
      "intervaloCambio": "1000 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "1000 H",
+     "intervaloMuestreo": "500 H",
      "revisionNivel": ""
     },
     {
@@ -16990,7 +16994,7 @@
      "lubricante": "Chevron ELC Antifreeze",
      "cantidad": "N/A",
      "tarea": "Lubricado",
-     "intervaloCambio": "",
+     "intervaloCambio": "8000 H",
      "metodo": "Manual",
      "intervaloMuestreo": "",
      "revisionNivel": ""
@@ -17002,16 +17006,20 @@
      "url": "https://cglapps.chevron.com/MSDSPDS/PDSDetailPage.aspx?docDataId=482303&docFormat=PDF"
     },
     {
-     "nombre": "Chevron 1000 THF",
-     "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=77322&docFormat=PDF"
-    },
-    {
      "nombre": "Chevron AW- ISO 68",
      "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=412567&docFormat=PDF"
     },
     {
-     "nombre": "Chevron Delo Eli Corrosion Inhibitor",
-     "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=431003&docFormat=PDF"
+     "nombre": "Chevron ELC Antifreeze",
+     "url": "https://cglapps.chevron.com/sdspds/PDSDetailPage.aspx?docDataId=76886&docFormat=PDF"
+    },
+    {
+     "nombre": "Chevron 1000 THF",
+     "url": "https://cglapps.chevron.com/sdspds/PDSDetailPage.aspx?docDataId=77322&docFormat=PDF"
+    },
+    {
+     "nombre": "Chevron Delo Gear LS SAE 80W90",
+     "url": "https://cglapps.chevron.com/sdspds/PDSDetailPage.aspx?docDataId=515698&docFormat=PDF"
     }
    ],
    "advertencia": "Por favor recordar usar los implementos de seguridad, los aceites y grasas calientes pueden causar quemaduras y heridas graves durante la manipulación de relubricado. Se recomienda realizar mantenimientos preventivos para observar el funcionamiento tribológico, detectar taponamientos o alzas de temperatura en el sistema. Recordar la importancia de la buena estibación y limpieza de los implementos de lubricación. Se recomienda suministrar esta ficha de lubricación al OEM para su aprobación de garantía. Antes de accionar los equipos se debe verificar los niveles. LAS GRÁFICAS DE PUNTOS DE LUBRICACIÓN PUEDEN VARIAR DESDE EL MANUAL VS IN SITU, POR ENDE EL LUBRICADOR Y JEFE DE LUBRICADORES DEBEN VERIFICAR EN CAMPO LOS PUNTOS DE LUBRICADO.",
