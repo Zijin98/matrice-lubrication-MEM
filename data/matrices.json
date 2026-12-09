@@ -1,6 +1,6 @@
 {
  "esquema": 2,
- "actualizado": "2026-12-09T17:05:06-05:00",
+ "actualizado": "2026-12-09T17:05:40-05:00",
  "plantilla": {
   "lugar": "Proyecto Buriticá",
   "departamento": "Departamento de Tribología",
@@ -1953,7 +1953,7 @@
    "codigo": "",
    "lugar": "Proyecto Buriticá",
    "fechaElaboracion": "2024-01-08",
-   "actualizado": "2026-12-09T17:00:57-05:00",
+   "actualizado": "2026-12-09T17:05:40-05:00",
    "imagen": "img/equipos/cat-988k.jpg",
    "puntos": [
     {
@@ -1997,7 +1997,7 @@
      "tarea": "Lubricado",
      "intervaloCambio": "2000 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "1000 H",
+     "intervaloMuestreo": "500 H",
      "revisionNivel": ""
     },
     {
@@ -2008,7 +2008,7 @@
      "tarea": "Lubricado",
      "intervaloCambio": "2000 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "1000 H",
+     "intervaloMuestreo": "500 H",
      "revisionNivel": ""
     },
     {
