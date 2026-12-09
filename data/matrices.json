@@ -1,6 +1,6 @@
 {
  "esquema": 2,
- "actualizado": "2026-12-09T14:51:56-05:00",
+ "actualizado": "2026-12-09T15:00:11-05:00",
  "plantilla": {
   "lugar": "Proyecto Buriticá",
   "departamento": "Departamento de Tribología",
@@ -13487,12 +13487,12 @@
   },
   {
    "id": "H004",
-   "activo": "CAT TH255",
+   "activo": "CAT TL642D",
    "codigo": "",
    "lugar": "Proyecto Buriticá",
    "fechaElaboracion": "2024-01-08",
-   "actualizado": "2026-11-30T16:23:26-05:00",
-   "imagen": "img/equipos/cat-th255.jpg",
+   "actualizado": "2026-12-09T15:00:11-05:00",
+   "imagen": "img/equipos/cat-tl642d.jpg",
    "puntos": [
     {
      "componente": "MOTOR",
@@ -13507,9 +13507,9 @@
     },
     {
      "componente": "HIDRÁULICO",
-     "codigoLIS": "CKT-30-M-G2",
-     "lubricante": "Chevron Delo TORQFORCE SAE 30",
-     "cantidad": "27",
+     "codigoLIS": "CKT-10W-M-G2",
+     "lubricante": "Chevron Delo TORQFORCE SAE 10W",
+     "cantidad": "41",
      "tarea": "Lubricado",
      "intervaloCambio": "2000 H",
      "metodo": "Manual",
@@ -13520,7 +13520,7 @@
      "componente": "TRANSMISIÓN Y CAJA DE TRANSFERENCIA",
      "codigoLIS": "CKT-30-M-G2",
      "lubricante": "Chevron Delo TORQFORCE SAE 30",
-     "cantidad": "1,5",
+     "cantidad": "4,3",
      "tarea": "Lubricado",
      "intervaloCambio": "1000 H",
      "metodo": "Manual",
@@ -13531,22 +13531,22 @@
      "componente": "DIFERENCIALES",
      "codigoLIS": "GL5-80W90-M-G2",
      "lubricante": "Chevron Delo Gear LS SAE 80W90",
-     "cantidad": "2",
+     "cantidad": "3,8",
      "tarea": "Lubricado",
      "intervaloCambio": "500 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "500 H",
+     "intervaloMuestreo": "250 H",
      "revisionNivel": ""
     },
     {
      "componente": "MANDOS FINALES",
      "codigoLIS": "GL5-80W90-M-G2",
      "lubricante": "Chevron Delo Gear LS SAE 80W90",
-     "cantidad": "0,2",
+     "cantidad": "0,7",
      "tarea": "Lubricado",
      "intervaloCambio": "500 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "1000H",
+     "intervaloMuestreo": "250 H",
      "revisionNivel": ""
     },
     {
@@ -13555,7 +13555,7 @@
      "lubricante": "Chevron ELC Antifreeze",
      "cantidad": "N/A",
      "tarea": "Lubricado",
-     "intervaloCambio": "2000 H",
+     "intervaloCambio": "8000 H",
      "metodo": "Manual",
      "intervaloMuestreo": "N/A",
      "revisionNivel": ""
@@ -13575,8 +13575,12 @@
      "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=431199&docFormat=PDF"
     },
     {
-     "nombre": "Chevron Delo Eli Corrosion Inhibitor",
-     "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=431003&docFormat=PDF"
+     "nombre": "Chevron Delo TORQFORCE SAE 10W",
+     "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=431199&docFormat=PDF"
+    },
+    {
+     "nombre": "Chevron ELC Antifreeze",
+     "url": "https://cglapps.chevron.com/sdspds/PDSDetailPage.aspx?docDataId=76886&docFormat=PDF"
     }
    ],
    "advertencia": "Por favor recordar usar los implementos de seguridad, los aceites y grasas calientes pueden causar quemaduras y heridas graves durante la manipulación de relubricado. Se recomienda realizar mantenimientos preventivos para observar el funcionamiento tribológico, detectar taponamientos o alzas de temperatura en el sistema. Recordar la importancia de la buena estibación y limpieza de los implementos de lubricación. Se recomienda suministrar esta ficha de lubricación al OEM para su aprobación de garantía. Antes de accionar los equipos se debe verificar los niveles. LAS GRÁFICAS DE PUNTOS DE LUBRICACIÓN PUEDEN VARIAR DESDE EL MANUAL VS IN SITU, POR ENDE EL LUBRICADOR Y JEFE DE LUBRICADORES DEBEN VERIFICAR EN CAMPO LOS PUNTOS DE LUBRICADO.",
@@ -13598,12 +13602,12 @@
   },
   {
    "id": "H005",
-   "activo": "CAT TH255",
+   "activo": "CAT TL642D",
    "codigo": "",
    "lugar": "Proyecto Buriticá",
    "fechaElaboracion": "2024-01-08",
-   "actualizado": "2026-11-30T16:26:13-05:00",
-   "imagen": "img/equipos/cat-th255.jpg",
+   "actualizado": "2026-12-09T15:00:11-05:00",
+   "imagen": "img/equipos/cat-tl642d.jpg",
    "puntos": [
     {
      "componente": "MOTOR",
@@ -13618,9 +13622,9 @@
     },
     {
      "componente": "HIDRÁULICO",
-     "codigoLIS": "CKT-30-M-G2",
-     "lubricante": "Chevron Delo TORQFORCE SAE 30",
-     "cantidad": "27",
+     "codigoLIS": "CKT-10W-M-G2",
+     "lubricante": "Chevron Delo TORQFORCE SAE 10W",
+     "cantidad": "41",
      "tarea": "Lubricado",
      "intervaloCambio": "2000 H",
      "metodo": "Manual",
@@ -13631,7 +13635,7 @@
      "componente": "TRANSMISIÓN Y CAJA DE TRANSFERENCIA",
      "codigoLIS": "CKT-30-M-G2",
      "lubricante": "Chevron Delo TORQFORCE SAE 30",
-     "cantidad": "1,5",
+     "cantidad": "4,3",
      "tarea": "Lubricado",
      "intervaloCambio": "1000 H",
      "metodo": "Manual",
@@ -13642,22 +13646,22 @@
      "componente": "DIFERENCIALES",
      "codigoLIS": "GL5-80W90-M-G2",
      "lubricante": "Chevron Delo Gear LS SAE 80W90",
-     "cantidad": "2",
+     "cantidad": "3,8",
      "tarea": "Lubricado",
      "intervaloCambio": "500 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "500 H",
+     "intervaloMuestreo": "250 H",
      "revisionNivel": ""
     },
     {
      "componente": "MANDOS FINALES",
      "codigoLIS": "GL5-80W90-M-G2",
      "lubricante": "Chevron Delo Gear LS SAE 80W90",
-     "cantidad": "0,2",
+     "cantidad": "0,7",
      "tarea": "Lubricado",
      "intervaloCambio": "500 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "1000 H",
+     "intervaloMuestreo": "250 H",
      "revisionNivel": ""
     },
     {
@@ -13666,7 +13670,7 @@
      "lubricante": "Chevron ELC Antifreeze",
      "cantidad": "N/A",
      "tarea": "Lubricado",
-     "intervaloCambio": "2000 H",
+     "intervaloCambio": "8000 H",
      "metodo": "Manual",
      "intervaloMuestreo": "N/A",
      "revisionNivel": ""
@@ -13686,8 +13690,12 @@
      "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=431199&docFormat=PDF"
     },
     {
-     "nombre": "Chevron Delo Eli Corrosion Inhibitor",
-     "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=431003&docFormat=PDF"
+     "nombre": "Chevron Delo TORQFORCE SAE 10W",
+     "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=431199&docFormat=PDF"
+    },
+    {
+     "nombre": "Chevron ELC Antifreeze",
+     "url": "https://cglapps.chevron.com/sdspds/PDSDetailPage.aspx?docDataId=76886&docFormat=PDF"
     }
    ],
    "advertencia": "Por favor recordar usar los implementos de seguridad, los aceites y grasas calientes pueden causar quemaduras y heridas graves durante la manipulación de relubricado. Se recomienda realizar mantenimientos preventivos para observar el funcionamiento tribológico, detectar taponamientos o alzas de temperatura en el sistema. Recordar la importancia de la buena estibación y limpieza de los implementos de lubricación. Se recomienda suministrar esta ficha de lubricación al OEM para su aprobación de garantía. Antes de accionar los equipos se debe verificar los niveles. LAS GRÁFICAS DE PUNTOS DE LUBRICACIÓN PUEDEN VARIAR DESDE EL MANUAL VS IN SITU, POR ENDE EL LUBRICADOR Y JEFE DE LUBRICADORES DEBEN VERIFICAR EN CAMPO LOS PUNTOS DE LUBRICADO.",
@@ -13709,12 +13717,12 @@
   },
   {
    "id": "H011",
-   "activo": "CAT TH255",
+   "activo": "CAT TL642D",
    "codigo": "",
    "lugar": "Proyecto Buriticá",
    "fechaElaboracion": "2024-01-08",
-   "actualizado": "2026-11-30T16:27:31-05:00",
-   "imagen": "img/equipos/cat-th255.jpg",
+   "actualizado": "2026-12-09T15:00:11-05:00",
+   "imagen": "img/equipos/cat-tl642d.jpg",
    "puntos": [
     {
      "componente": "MOTOR",
@@ -13729,9 +13737,9 @@
     },
     {
      "componente": "HIDRÁULICO",
-     "codigoLIS": "CKT-30-M-G2",
-     "lubricante": "Chevron Delo TORQFORCE SAE 30",
-     "cantidad": "27",
+     "codigoLIS": "CKT-10W-M-G2",
+     "lubricante": "Chevron Delo TORQFORCE SAE 10W",
+     "cantidad": "41",
      "tarea": "Lubricado",
      "intervaloCambio": "2000 H",
      "metodo": "Manual",
@@ -13742,7 +13750,7 @@
      "componente": "TRANSMISIÓN Y CAJA DE TRANSFERENCIA",
      "codigoLIS": "CKT-30-M-G2",
      "lubricante": "Chevron Delo TORQFORCE SAE 30",
-     "cantidad": "1,5",
+     "cantidad": "4,3",
      "tarea": "Lubricado",
      "intervaloCambio": "1000 H",
      "metodo": "Manual",
@@ -13753,22 +13761,22 @@
      "componente": "DIFERENCIALES",
      "codigoLIS": "GL5-80W90-M-G2",
      "lubricante": "Chevron Delo Gear LS SAE 80W90",
-     "cantidad": "2",
+     "cantidad": "3,8",
      "tarea": "Lubricado",
      "intervaloCambio": "500 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "500 H",
+     "intervaloMuestreo": "250 H",
      "revisionNivel": ""
     },
     {
      "componente": "MANDOS FINALES",
      "codigoLIS": "GL5-80W90-M-G2",
      "lubricante": "Chevron Delo Gear LS SAE 80W90",
-     "cantidad": "0,2",
+     "cantidad": "0,7",
      "tarea": "Lubricado",
      "intervaloCambio": "500 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "1000 H",
+     "intervaloMuestreo": "250 H",
      "revisionNivel": ""
     },
     {
@@ -13777,7 +13785,7 @@
      "lubricante": "Chevron ELC Antifreeze",
      "cantidad": "N/A",
      "tarea": "Lubricado",
-     "intervaloCambio": "2000 H",
+     "intervaloCambio": "8000 H",
      "metodo": "Manual",
      "intervaloMuestreo": "N/A",
      "revisionNivel": ""
@@ -13797,8 +13805,12 @@
      "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=431199&docFormat=PDF"
     },
     {
-     "nombre": "Chevron Delo Eli Corrosion Inhibitor",
-     "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=431003&docFormat=PDF"
+     "nombre": "Chevron Delo TORQFORCE SAE 10W",
+     "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=431199&docFormat=PDF"
+    },
+    {
+     "nombre": "Chevron ELC Antifreeze",
+     "url": "https://cglapps.chevron.com/sdspds/PDSDetailPage.aspx?docDataId=76886&docFormat=PDF"
     }
    ],
    "advertencia": "Por favor recordar usar los implementos de seguridad, los aceites y grasas calientes pueden causar quemaduras y heridas graves durante la manipulación de relubricado. Se recomienda realizar mantenimientos preventivos para observar el funcionamiento tribológico, detectar taponamientos o alzas de temperatura en el sistema. Recordar la importancia de la buena estibación y limpieza de los implementos de lubricación. Se recomienda suministrar esta ficha de lubricación al OEM para su aprobación de garantía. Antes de accionar los equipos se debe verificar los niveles. LAS GRÁFICAS DE PUNTOS DE LUBRICACIÓN PUEDEN VARIAR DESDE EL MANUAL VS IN SITU, POR ENDE EL LUBRICADOR Y JEFE DE LUBRICADORES DEBEN VERIFICAR EN CAMPO LOS PUNTOS DE LUBRICADO.",
@@ -13820,12 +13832,12 @@
   },
   {
    "id": "H012",
-   "activo": "CAT TH255",
+   "activo": "CAT TL642D",
    "codigo": "",
    "lugar": "Proyecto Buriticá",
    "fechaElaboracion": "2024-01-08",
-   "actualizado": "2026-11-30T16:28:27-05:00",
-   "imagen": "img/equipos/cat-th255.jpg",
+   "actualizado": "2026-12-09T15:00:11-05:00",
+   "imagen": "img/equipos/cat-tl642d.jpg",
    "puntos": [
     {
      "componente": "MOTOR",
@@ -13840,9 +13852,9 @@
     },
     {
      "componente": "HIDRÁULICO",
-     "codigoLIS": "CKT-30-M-G2",
-     "lubricante": "Chevron Delo TORQFORCE SAE 30",
-     "cantidad": "27",
+     "codigoLIS": "CKT-10W-M-G2",
+     "lubricante": "Chevron Delo TORQFORCE SAE 10W",
+     "cantidad": "41",
      "tarea": "Lubricado",
      "intervaloCambio": "2000 H",
      "metodo": "Manual",
@@ -13853,7 +13865,7 @@
      "componente": "TRANSMISIÓN Y CAJA DE TRANSFERENCIA",
      "codigoLIS": "CKT-30-M-G2",
      "lubricante": "Chevron Delo TORQFORCE SAE 30",
-     "cantidad": "1,5",
+     "cantidad": "4,3",
      "tarea": "Lubricado",
      "intervaloCambio": "1000 H",
      "metodo": "Manual",
@@ -13864,22 +13876,22 @@
      "componente": "DIFERENCIALES",
      "codigoLIS": "GL5-80W90-M-G2",
      "lubricante": "Chevron Delo Gear LS SAE 80W90",
-     "cantidad": "2",
+     "cantidad": "3,8",
      "tarea": "Lubricado",
      "intervaloCambio": "500 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "500 H",
+     "intervaloMuestreo": "250 H",
      "revisionNivel": ""
     },
     {
      "componente": "MANDOS FINALES",
      "codigoLIS": "GL5-80W90-M-G2",
      "lubricante": "Chevron Delo Gear LS SAE 80W90",
-     "cantidad": "0,2",
+     "cantidad": "0,7",
      "tarea": "Lubricado",
      "intervaloCambio": "500 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "1000 H",
+     "intervaloMuestreo": "250 H",
      "revisionNivel": ""
     },
     {
@@ -13888,7 +13900,7 @@
      "lubricante": "Chevron ELC Antifreeze",
      "cantidad": "N/A",
      "tarea": "Lubricado",
-     "intervaloCambio": "2000 H",
+     "intervaloCambio": "8000 H",
      "metodo": "Manual",
      "intervaloMuestreo": "N/A",
      "revisionNivel": ""
@@ -13908,8 +13920,12 @@
      "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=431199&docFormat=PDF"
     },
     {
-     "nombre": "Chevron Delo Eli Corrosion Inhibitor",
-     "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=431003&docFormat=PDF"
+     "nombre": "Chevron Delo TORQFORCE SAE 10W",
+     "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=431199&docFormat=PDF"
+    },
+    {
+     "nombre": "Chevron ELC Antifreeze",
+     "url": "https://cglapps.chevron.com/sdspds/PDSDetailPage.aspx?docDataId=76886&docFormat=PDF"
     }
    ],
    "advertencia": "Por favor recordar usar los implementos de seguridad, los aceites y grasas calientes pueden causar quemaduras y heridas graves durante la manipulación de relubricado. Se recomienda realizar mantenimientos preventivos para observar el funcionamiento tribológico, detectar taponamientos o alzas de temperatura en el sistema. Recordar la importancia de la buena estibación y limpieza de los implementos de lubricación. Se recomienda suministrar esta ficha de lubricación al OEM para su aprobación de garantía. Antes de accionar los equipos se debe verificar los niveles. LAS GRÁFICAS DE PUNTOS DE LUBRICACIÓN PUEDEN VARIAR DESDE EL MANUAL VS IN SITU, POR ENDE EL LUBRICADOR Y JEFE DE LUBRICADORES DEBEN VERIFICAR EN CAMPO LOS PUNTOS DE LUBRICADO.",
@@ -15521,7 +15537,7 @@
    "codigo": "",
    "lugar": "Proyecto Buriticá",
    "fechaElaboracion": "2024-01-08",
-   "actualizado": "2026-12-01T16:35:19-05:00",
+   "actualizado": "2026-12-09T15:00:11-05:00",
    "imagen": "img/equipos/cat-tl642d.jpg",
    "puntos": [
     {
@@ -15565,7 +15581,7 @@
      "tarea": "Lubricado",
      "intervaloCambio": "500 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "500 H",
+     "intervaloMuestreo": "250 H",
      "revisionNivel": ""
     },
     {
@@ -15576,7 +15592,7 @@
      "tarea": "Lubricado",
      "intervaloCambio": "500 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "1000 H",
+     "intervaloMuestreo": "250 H",
      "revisionNivel": ""
     },
     {
@@ -15585,7 +15601,7 @@
      "lubricante": "Chevron ELC Antifreeze",
      "cantidad": "N/A",
      "tarea": "Lubricado",
-     "intervaloCambio": "2000 H",
+     "intervaloCambio": "8000 H",
      "metodo": "Manual",
      "intervaloMuestreo": "N/A",
      "revisionNivel": ""
@@ -15607,6 +15623,10 @@
     {
      "nombre": "Chevron Delo TORQFORCE SAE 10W",
      "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=431199&docFormat=PDF"
+    },
+    {
+     "nombre": "Chevron ELC Antifreeze",
+     "url": "https://cglapps.chevron.com/sdspds/PDSDetailPage.aspx?docDataId=76886&docFormat=PDF"
     }
    ],
    "advertencia": "Por favor recordar usar los implementos de seguridad, los aceites y grasas calientes pueden causar quemaduras y heridas graves durante la manipulación de relubricado. Se recomienda realizar mantenimientos preventivos para observar el funcionamiento tribológico, detectar taponamientos o alzas de temperatura en el sistema. Recordar la importancia de la buena estibación y limpieza de los implementos de lubricación. Se recomienda suministrar esta ficha de lubricación al OEM para su aprobación de garantía. Antes de accionar los equipos se debe verificar los niveles. LAS GRÁFICAS DE PUNTOS DE LUBRICACIÓN PUEDEN VARIAR DESDE EL MANUAL VS IN SITU, POR ENDE EL LUBRICADOR Y JEFE DE LUBRICADORES DEBEN VERIFICAR EN CAMPO LOS PUNTOS DE LUBRICADO.",
@@ -15632,7 +15652,7 @@
    "codigo": "",
    "lugar": "Proyecto Buriticá",
    "fechaElaboracion": "2024-01-08",
-   "actualizado": "2026-11-08T15:25:45-05:00",
+   "actualizado": "2026-12-09T15:00:11-05:00",
    "imagen": "img/equipos/cat-tl642d.jpg",
    "puntos": [
     {
@@ -15654,7 +15674,7 @@
      "tarea": "Lubricado",
      "intervaloCambio": "2000 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "250 H",
+     "intervaloMuestreo": "500 H",
      "revisionNivel": ""
     },
     {
@@ -15696,7 +15716,7 @@
      "lubricante": "Chevron ELC Antifreeze",
      "cantidad": "N/A",
      "tarea": "Lubricado",
-     "intervaloCambio": "2000 H",
+     "intervaloCambio": "8000 H",
      "metodo": "Manual",
      "intervaloMuestreo": "N/A",
      "revisionNivel": ""
@@ -15718,6 +15738,10 @@
     {
      "nombre": "Chevron Delo TORQFORCE SAE 10W",
      "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=431199&docFormat=PDF"
+    },
+    {
+     "nombre": "Chevron ELC Antifreeze",
+     "url": "https://cglapps.chevron.com/sdspds/PDSDetailPage.aspx?docDataId=76886&docFormat=PDF"
     }
    ],
    "advertencia": "Por favor recordar usar los implementos de seguridad, los aceites y grasas calientes pueden causar quemaduras y heridas graves durante la manipulación de relubricado. Se recomienda realizar mantenimientos preventivos para observar el funcionamiento tribológico, detectar taponamientos o alzas de temperatura en el sistema. Recordar la importancia de la buena estibación y limpieza de los implementos de lubricación. Se recomienda suministrar esta ficha de lubricación al OEM para su aprobación de garantía. Antes de accionar los equipos se debe verificar los niveles. LAS GRÁFICAS DE PUNTOS DE LUBRICACIÓN PUEDEN VARIAR DESDE EL MANUAL VS IN SITU, POR ENDE EL LUBRICADOR Y JEFE DE LUBRICADORES DEBEN VERIFICAR EN CAMPO LOS PUNTOS DE LUBRICADO.",
@@ -15739,18 +15763,18 @@
   },
   {
    "id": "H001",
-   "activo": "CAT TL1055D",
+   "activo": "CAT TL642D",
    "codigo": "",
    "lugar": "Proyecto Buriticá",
    "fechaElaboracion": "2024-01-08",
-   "actualizado": "2026-11-30T13:43:38-05:00",
-   "imagen": "img/equipos/cat-tl1055d.jpg",
+   "actualizado": "2026-12-09T15:00:11-05:00",
+   "imagen": "img/equipos/cat-tl642d.jpg",
    "puntos": [
     {
      "componente": "MOTOR",
      "codigoLIS": "CK4-15W40-B-G3",
      "lubricante": "Chevron Delo 400 XLE SB SAE 15W40",
-     "cantidad": "2,1",
+     "cantidad": "2,4",
      "tarea": "Lubricado",
      "intervaloCambio": "500 H",
      "metodo": "Manual",
@@ -15759,9 +15783,9 @@
     },
     {
      "componente": "HIDRÁULICO",
-     "codigoLIS": "CKT-30-M-G2",
-     "lubricante": "Chevron Delo TORQFORCE SAE 30",
-     "cantidad": "48,6",
+     "codigoLIS": "CKT-10W-M-G2",
+     "lubricante": "Chevron Delo TORQFORCE SAE 10W",
+     "cantidad": "41",
      "tarea": "Lubricado",
      "intervaloCambio": "2000 H",
      "metodo": "Manual",
@@ -15783,22 +15807,22 @@
      "componente": "DIFERENCIALES",
      "codigoLIS": "GL5-80W90-M-G2",
      "lubricante": "Chevron Delo Gear LS SAE 80W90",
-     "cantidad": "7,3",
+     "cantidad": "3,8",
      "tarea": "Lubricado",
-     "intervaloCambio": "1000 H",
+     "intervaloCambio": "500 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "500 H",
+     "intervaloMuestreo": "250 H",
      "revisionNivel": ""
     },
     {
      "componente": "MANDOS FINALES",
      "codigoLIS": "GL5-80W90-M-G2",
      "lubricante": "Chevron Delo Gear LS SAE 80W90",
-     "cantidad": "4",
+     "cantidad": "0,7",
      "tarea": "Lubricado",
-     "intervaloCambio": "1000 H",
+     "intervaloCambio": "500 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "1000 H",
+     "intervaloMuestreo": "250 H",
      "revisionNivel": ""
     },
     {
@@ -15807,7 +15831,7 @@
      "lubricante": "Chevron ELC Antifreeze",
      "cantidad": "N/A",
      "tarea": "Lubricado",
-     "intervaloCambio": "2000 H",
+     "intervaloCambio": "8000 H",
      "metodo": "Manual",
      "intervaloMuestreo": "N/A",
      "revisionNivel": ""
@@ -15827,8 +15851,12 @@
      "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=431199&docFormat=PDF"
     },
     {
-     "nombre": "Chevron Delo Eli Corrosion Inhibitor",
-     "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=431003&docFormat=PDF"
+     "nombre": "Chevron Delo TORQFORCE SAE 10W",
+     "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=431199&docFormat=PDF"
+    },
+    {
+     "nombre": "Chevron ELC Antifreeze",
+     "url": "https://cglapps.chevron.com/sdspds/PDSDetailPage.aspx?docDataId=76886&docFormat=PDF"
     }
    ],
    "advertencia": "Por favor recordar usar los implementos de seguridad, los aceites y grasas calientes pueden causar quemaduras y heridas graves durante la manipulación de relubricado. Se recomienda realizar mantenimientos preventivos para observar el funcionamiento tribológico, detectar taponamientos o alzas de temperatura en el sistema. Recordar la importancia de la buena estibación y limpieza de los implementos de lubricación. Se recomienda suministrar esta ficha de lubricación al OEM para su aprobación de garantía. Antes de accionar los equipos se debe verificar los niveles. LAS GRÁFICAS DE PUNTOS DE LUBRICACIÓN PUEDEN VARIAR DESDE EL MANUAL VS IN SITU, POR ENDE EL LUBRICADOR Y JEFE DE LUBRICADORES DEBEN VERIFICAR EN CAMPO LOS PUNTOS DE LUBRICADO.",
@@ -15850,18 +15878,18 @@
   },
   {
    "id": "H002",
-   "activo": "CAT TL1055D",
+   "activo": "CAT TL642D",
    "codigo": "",
    "lugar": "Proyecto Buriticá",
    "fechaElaboracion": "2024-01-08",
-   "actualizado": "2026-11-30T13:44:41-05:00",
-   "imagen": "img/equipos/cat-tl1055d.jpg",
+   "actualizado": "2026-12-09T15:00:11-05:00",
+   "imagen": "img/equipos/cat-tl642d.jpg",
    "puntos": [
     {
      "componente": "MOTOR",
      "codigoLIS": "CK4-15W40-B-G3",
      "lubricante": "Chevron Delo 400 XLE SB SAE 15W40",
-     "cantidad": "2,1",
+     "cantidad": "2,4",
      "tarea": "Lubricado",
      "intervaloCambio": "500 H",
      "metodo": "Manual",
@@ -15870,9 +15898,9 @@
     },
     {
      "componente": "HIDRÁULICO",
-     "codigoLIS": "CKT-30-M-G2",
-     "lubricante": "Chevron Delo TORQFORCE SAE 30",
-     "cantidad": "48,6",
+     "codigoLIS": "CKT-10W-M-G2",
+     "lubricante": "Chevron Delo TORQFORCE SAE 10W",
+     "cantidad": "41",
      "tarea": "Lubricado",
      "intervaloCambio": "2000 H",
      "metodo": "Manual",
@@ -15894,22 +15922,22 @@
      "componente": "DIFERENCIALES",
      "codigoLIS": "GL5-80W90-M-G2",
      "lubricante": "Chevron Delo Gear LS SAE 80W90",
-     "cantidad": "7,3",
+     "cantidad": "3,8",
      "tarea": "Lubricado",
-     "intervaloCambio": "1000 H",
+     "intervaloCambio": "500 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "500 H",
+     "intervaloMuestreo": "250 H",
      "revisionNivel": ""
     },
     {
      "componente": "MANDOS FINALES",
      "codigoLIS": "GL5-80W90-M-G2",
      "lubricante": "Chevron Delo Gear LS SAE 80W90",
-     "cantidad": "4",
+     "cantidad": "0,7",
      "tarea": "Lubricado",
-     "intervaloCambio": "1000 H",
+     "intervaloCambio": "500 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "1000 H",
+     "intervaloMuestreo": "250 H",
      "revisionNivel": ""
     },
     {
@@ -15918,7 +15946,7 @@
      "lubricante": "Chevron ELC Antifreeze",
      "cantidad": "N/A",
      "tarea": "Lubricado",
-     "intervaloCambio": "2000 H",
+     "intervaloCambio": "8000 H",
      "metodo": "Manual",
      "intervaloMuestreo": "N/A",
      "revisionNivel": ""
@@ -15938,8 +15966,12 @@
      "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=431199&docFormat=PDF"
     },
     {
-     "nombre": "Chevron Delo Eli Corrosion Inhibitor",
-     "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=431003&docFormat=PDF"
+     "nombre": "Chevron Delo TORQFORCE SAE 10W",
+     "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=431199&docFormat=PDF"
+    },
+    {
+     "nombre": "Chevron ELC Antifreeze",
+     "url": "https://cglapps.chevron.com/sdspds/PDSDetailPage.aspx?docDataId=76886&docFormat=PDF"
     }
    ],
    "advertencia": "Por favor recordar usar los implementos de seguridad, los aceites y grasas calientes pueden causar quemaduras y heridas graves durante la manipulación de relubricado. Se recomienda realizar mantenimientos preventivos para observar el funcionamiento tribológico, detectar taponamientos o alzas de temperatura en el sistema. Recordar la importancia de la buena estibación y limpieza de los implementos de lubricación. Se recomienda suministrar esta ficha de lubricación al OEM para su aprobación de garantía. Antes de accionar los equipos se debe verificar los niveles. LAS GRÁFICAS DE PUNTOS DE LUBRICACIÓN PUEDEN VARIAR DESDE EL MANUAL VS IN SITU, POR ENDE EL LUBRICADOR Y JEFE DE LUBRICADORES DEBEN VERIFICAR EN CAMPO LOS PUNTOS DE LUBRICADO.",
@@ -15961,18 +15993,18 @@
   },
   {
    "id": "H003",
-   "activo": "CAT TL1055D",
+   "activo": "CAT TL642D",
    "codigo": "",
    "lugar": "Proyecto Buriticá",
    "fechaElaboracion": "2024-01-08",
-   "actualizado": "2026-11-30T13:47:18-05:00",
-   "imagen": "img/equipos/cat-tl1055d.jpg",
+   "actualizado": "2026-12-09T15:00:11-05:00",
+   "imagen": "img/equipos/cat-tl642d.jpg",
    "puntos": [
     {
      "componente": "MOTOR",
      "codigoLIS": "CK4-15W40-B-G3",
      "lubricante": "Chevron Delo 400 XLE SB SAE 15W40",
-     "cantidad": "2,1",
+     "cantidad": "2,4",
      "tarea": "Lubricado",
      "intervaloCambio": "500 H",
      "metodo": "Manual",
@@ -15981,9 +16013,9 @@
     },
     {
      "componente": "HIDRÁULICO",
-     "codigoLIS": "CKT-30-M-G2",
-     "lubricante": "Chevron Delo TORQFORCE SAE 30",
-     "cantidad": "48,6",
+     "codigoLIS": "CKT-10W-M-G2",
+     "lubricante": "Chevron Delo TORQFORCE SAE 10W",
+     "cantidad": "41",
      "tarea": "Lubricado",
      "intervaloCambio": "2000 H",
      "metodo": "Manual",
@@ -16005,22 +16037,22 @@
      "componente": "DIFERENCIALES",
      "codigoLIS": "GL5-80W90-M-G2",
      "lubricante": "Chevron Delo Gear LS SAE 80W90",
-     "cantidad": "7,3",
+     "cantidad": "3,8",
      "tarea": "Lubricado",
-     "intervaloCambio": "1000 H",
+     "intervaloCambio": "500 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "500 H",
+     "intervaloMuestreo": "250 H",
      "revisionNivel": ""
     },
     {
      "componente": "MANDOS FINALES",
      "codigoLIS": "GL5-80W90-M-G2",
      "lubricante": "Chevron Delo Gear LS SAE 80W90",
-     "cantidad": "4",
+     "cantidad": "0,7",
      "tarea": "Lubricado",
-     "intervaloCambio": "1000 H",
+     "intervaloCambio": "500 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "1000 H",
+     "intervaloMuestreo": "250 H",
      "revisionNivel": ""
     },
     {
@@ -16029,7 +16061,7 @@
      "lubricante": "Chevron ELC Antifreeze",
      "cantidad": "N/A",
      "tarea": "Lubricado",
-     "intervaloCambio": "2000 H",
+     "intervaloCambio": "8000 H",
      "metodo": "Manual",
      "intervaloMuestreo": "N/A",
      "revisionNivel": ""
@@ -16049,8 +16081,12 @@
      "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=431199&docFormat=PDF"
     },
     {
-     "nombre": "Chevron Delo Eli Corrosion Inhibitor",
-     "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=431003&docFormat=PDF"
+     "nombre": "Chevron Delo TORQFORCE SAE 10W",
+     "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=431199&docFormat=PDF"
+    },
+    {
+     "nombre": "Chevron ELC Antifreeze",
+     "url": "https://cglapps.chevron.com/sdspds/PDSDetailPage.aspx?docDataId=76886&docFormat=PDF"
     }
    ],
    "advertencia": "Por favor recordar usar los implementos de seguridad, los aceites y grasas calientes pueden causar quemaduras y heridas graves durante la manipulación de relubricado. Se recomienda realizar mantenimientos preventivos para observar el funcionamiento tribológico, detectar taponamientos o alzas de temperatura en el sistema. Recordar la importancia de la buena estibación y limpieza de los implementos de lubricación. Se recomienda suministrar esta ficha de lubricación al OEM para su aprobación de garantía. Antes de accionar los equipos se debe verificar los niveles. LAS GRÁFICAS DE PUNTOS DE LUBRICACIÓN PUEDEN VARIAR DESDE EL MANUAL VS IN SITU, POR ENDE EL LUBRICADOR Y JEFE DE LUBRICADORES DEBEN VERIFICAR EN CAMPO LOS PUNTOS DE LUBRICADO.",
