@@ -1,6 +1,6 @@
 {
  "esquema": 2,
- "actualizado": "2026-12-09T14:30:32-05:00",
+ "actualizado": "2026-12-09T14:32:45-05:00",
  "plantilla": {
   "lugar": "Proyecto Buriticá",
   "departamento": "Departamento de Tribología",
@@ -10968,13 +10968,13 @@
    "codigo": "",
    "lugar": "Proyecto Buriticá",
    "fechaElaboracion": "2024-01-08",
-   "actualizado": "2026-11-11T13:53:47-05:00",
+   "actualizado": "2026-12-09T14:32:45-05:00",
    "imagen": "img/equipos/bobcat-s570.jpg",
    "puntos": [
     {
      "componente": "MOTOR",
-     "codigoLIS": "CK-4-15W-40-M-G2",
-     "lubricante": "Chevron SDE SAE 15W40",
+     "codigoLIS": "CK4-15W40-B-G3",
+     "lubricante": "Chevron Delo 400 XLE SB SAE 15W40",
      "cantidad": "2,7",
      "tarea": "Lubricado",
      "intervaloCambio": "500 H",
@@ -10988,7 +10988,7 @@
      "lubricante": "Chevron Hydraulic Oil AW-M 68",
      "cantidad": "10",
      "tarea": "Lubricado",
-     "intervaloCambio": "1000 H",
+     "intervaloCambio": "2000 H",
      "metodo": "Manual",
      "intervaloMuestreo": "1000 H",
      "revisionNivel": ""
@@ -10999,7 +10999,7 @@
      "lubricante": "Chevron Delo Gear LS SAE 80W90",
      "cantidad": "9",
      "tarea": "Lubricado",
-     "intervaloCambio": "500 H",
+     "intervaloCambio": "1000 H",
      "metodo": "Manual",
      "intervaloMuestreo": "500 H",
      "revisionNivel": ""
@@ -11010,7 +11010,7 @@
      "lubricante": "Chevron ELC Antifreeze",
      "cantidad": "N/A",
      "tarea": "Lubricado",
-     "intervaloCambio": "2000 H",
+     "intervaloCambio": "8000 H",
      "metodo": "Manual",
      "intervaloMuestreo": "N/A",
      "revisionNivel": ""
@@ -11030,8 +11030,8 @@
      "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=516409&docFormat=PDF"
     },
     {
-     "nombre": "Chevron Delo Eli Corrosion Inhibitor",
-     "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=431003&docFormat=PDF"
+     "nombre": "Chevron ELC Antifreeze",
+     "url": "https://cglapps.chevron.com/sdspds/PDSDetailPage.aspx?docDataId=76886&docFormat=PDF"
     }
    ],
    "advertencia": "Por favor recordar usar los implementos de seguridad, los aceites y grasas calientes pueden causar quemaduras y heridas graves durante la manipulación de relubricado. Se recomienda realizar mantenimientos preventivos para observar el funcionamiento tribológico, detectar taponamientos o alzas de temperatura en el sistema. Recordar la importancia de la buena estibación y limpieza de los implementos de lubricación. Se recomienda suministrar esta ficha de lubricación al OEM para su aprobación de garantía. Antes de accionar los equipos se debe verificar los niveles. LAS GRÁFICAS DE PUNTOS DE LUBRICACIÓN PUEDEN VARIAR DESDE EL MANUAL VS IN SITU, POR ENDE EL LUBRICADOR Y JEFE DE LUBRICADORES DEBEN VERIFICAR EN CAMPO LOS PUNTOS DE LUBRICADO.",
@@ -11057,13 +11057,13 @@
    "codigo": "",
    "lugar": "Proyecto Buriticá",
    "fechaElaboracion": "2024-01-08",
-   "actualizado": "2026-11-08T11:13:34-05:00",
+   "actualizado": "2026-12-09T14:32:45-05:00",
    "imagen": "img/equipos/bobcat-s570.jpg",
    "puntos": [
     {
      "componente": "MOTOR",
-     "codigoLIS": "CK-4-15W-40-M-G2",
-     "lubricante": "Chevron SDE SAE 15W40",
+     "codigoLIS": "CK4-15W40-B-G3",
+     "lubricante": "Chevron Delo 400 XLE SB SAE 15W40",
      "cantidad": "2,7",
      "tarea": "Lubricado",
      "intervaloCambio": "500 H",
@@ -11077,9 +11077,9 @@
      "lubricante": "Chevron Hydraulic Oil AW-M 68",
      "cantidad": "10",
      "tarea": "Lubricado",
-     "intervaloCambio": "1000 H",
+     "intervaloCambio": "2000 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "250 H",
+     "intervaloMuestreo": "1000 H",
      "revisionNivel": ""
     },
     {
@@ -11088,7 +11088,7 @@
      "lubricante": "Chevron Delo Gear LS SAE 80W90",
      "cantidad": "9",
      "tarea": "Lubricado",
-     "intervaloCambio": "500 H",
+     "intervaloCambio": "1000 H",
      "metodo": "Manual",
      "intervaloMuestreo": "500 H",
      "revisionNivel": ""
@@ -11099,7 +11099,7 @@
      "lubricante": "Chevron ELC Antifreeze",
      "cantidad": "N/A",
      "tarea": "Lubricado",
-     "intervaloCambio": "2000 H",
+     "intervaloCambio": "8000 H",
      "metodo": "Manual",
      "intervaloMuestreo": "N/A",
      "revisionNivel": ""
@@ -11119,8 +11119,8 @@
      "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=516409&docFormat=PDF"
     },
     {
-     "nombre": "Chevron Delo Eli Corrosion Inhibitor",
-     "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=431003&docFormat=PDF"
+     "nombre": "Chevron ELC Antifreeze",
+     "url": "https://cglapps.chevron.com/sdspds/PDSDetailPage.aspx?docDataId=76886&docFormat=PDF"
     }
    ],
    "advertencia": "Por favor recordar usar los implementos de seguridad, los aceites y grasas calientes pueden causar quemaduras y heridas graves durante la manipulación de relubricado. Se recomienda realizar mantenimientos preventivos para observar el funcionamiento tribológico, detectar taponamientos o alzas de temperatura en el sistema. Recordar la importancia de la buena estibación y limpieza de los implementos de lubricación. Se recomienda suministrar esta ficha de lubricación al OEM para su aprobación de garantía. Antes de accionar los equipos se debe verificar los niveles. LAS GRÁFICAS DE PUNTOS DE LUBRICACIÓN PUEDEN VARIAR DESDE EL MANUAL VS IN SITU, POR ENDE EL LUBRICADOR Y JEFE DE LUBRICADORES DEBEN VERIFICAR EN CAMPO LOS PUNTOS DE LUBRICADO.",
@@ -11146,13 +11146,13 @@
    "codigo": "",
    "lugar": "Proyecto Buriticá",
    "fechaElaboracion": "2024-01-08",
-   "actualizado": "2026-11-08T11:14:49-05:00",
+   "actualizado": "2026-12-09T14:32:45-05:00",
    "imagen": "img/equipos/bobcat-s570.jpg",
    "puntos": [
     {
      "componente": "MOTOR",
-     "codigoLIS": "CK-4-15W-40-M-G2",
-     "lubricante": "Chevron SDE SAE 15W40",
+     "codigoLIS": "CK4-15W40-B-G3",
+     "lubricante": "Chevron Delo 400 XLE SB SAE 15W40",
      "cantidad": "2,7",
      "tarea": "Lubricado",
      "intervaloCambio": "500 H",
@@ -11166,9 +11166,9 @@
      "lubricante": "Chevron Hydraulic Oil AW-M 68",
      "cantidad": "10",
      "tarea": "Lubricado",
-     "intervaloCambio": "1000 H",
+     "intervaloCambio": "2000 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "250 H",
+     "intervaloMuestreo": "1000 H",
      "revisionNivel": ""
     },
     {
@@ -11177,7 +11177,7 @@
      "lubricante": "Chevron Delo Gear LS SAE 80W90",
      "cantidad": "9",
      "tarea": "Lubricado",
-     "intervaloCambio": "500 H",
+     "intervaloCambio": "1000 H",
      "metodo": "Manual",
      "intervaloMuestreo": "500 H",
      "revisionNivel": ""
@@ -11188,7 +11188,7 @@
      "lubricante": "Chevron ELC Antifreeze",
      "cantidad": "N/A",
      "tarea": "Lubricado",
-     "intervaloCambio": "2000 H",
+     "intervaloCambio": "8000 H",
      "metodo": "Manual",
      "intervaloMuestreo": "N/A",
      "revisionNivel": ""
@@ -11208,8 +11208,8 @@
      "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=516409&docFormat=PDF"
     },
     {
-     "nombre": "Chevron Delo Eli Corrosion Inhibitor",
-     "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=431003&docFormat=PDF"
+     "nombre": "Chevron ELC Antifreeze",
+     "url": "https://cglapps.chevron.com/sdspds/PDSDetailPage.aspx?docDataId=76886&docFormat=PDF"
     }
    ],
    "advertencia": "Por favor recordar usar los implementos de seguridad, los aceites y grasas calientes pueden causar quemaduras y heridas graves durante la manipulación de relubricado. Se recomienda realizar mantenimientos preventivos para observar el funcionamiento tribológico, detectar taponamientos o alzas de temperatura en el sistema. Recordar la importancia de la buena estibación y limpieza de los implementos de lubricación. Se recomienda suministrar esta ficha de lubricación al OEM para su aprobación de garantía. Antes de accionar los equipos se debe verificar los niveles. LAS GRÁFICAS DE PUNTOS DE LUBRICACIÓN PUEDEN VARIAR DESDE EL MANUAL VS IN SITU, POR ENDE EL LUBRICADOR Y JEFE DE LUBRICADORES DEBEN VERIFICAR EN CAMPO LOS PUNTOS DE LUBRICADO.",
@@ -11235,13 +11235,13 @@
    "codigo": "",
    "lugar": "Proyecto Buriticá",
    "fechaElaboracion": "2024-01-08",
-   "actualizado": "2026-11-08T11:15:35-05:00",
+   "actualizado": "2026-12-09T14:32:45-05:00",
    "imagen": "img/equipos/bobcat-s570.jpg",
    "puntos": [
     {
      "componente": "MOTOR",
-     "codigoLIS": "CK-4-15W-40-M-G2",
-     "lubricante": "Chevron SDE SAE 15W40",
+     "codigoLIS": "CK4-15W40-B-G3",
+     "lubricante": "Chevron Delo 400 XLE SB SAE 15W40",
      "cantidad": "2,7",
      "tarea": "Lubricado",
      "intervaloCambio": "500 H",
@@ -11255,9 +11255,9 @@
      "lubricante": "Chevron Hydraulic Oil AW-M 68",
      "cantidad": "10",
      "tarea": "Lubricado",
-     "intervaloCambio": "1000 H",
+     "intervaloCambio": "2000 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "250 H",
+     "intervaloMuestreo": "1000 H",
      "revisionNivel": ""
     },
     {
@@ -11266,7 +11266,7 @@
      "lubricante": "Chevron Delo Gear LS SAE 80W90",
      "cantidad": "9",
      "tarea": "Lubricado",
-     "intervaloCambio": "500 H",
+     "intervaloCambio": "1000 H",
      "metodo": "Manual",
      "intervaloMuestreo": "500 H",
      "revisionNivel": ""
@@ -11277,7 +11277,7 @@
      "lubricante": "Chevron ELC Antifreeze",
      "cantidad": "N/A",
      "tarea": "Lubricado",
-     "intervaloCambio": "2000 H",
+     "intervaloCambio": "8000 H",
      "metodo": "Manual",
      "intervaloMuestreo": "N/A",
      "revisionNivel": ""
@@ -11297,8 +11297,8 @@
      "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=516409&docFormat=PDF"
     },
     {
-     "nombre": "Chevron Delo Eli Corrosion Inhibitor",
-     "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=431003&docFormat=PDF"
+     "nombre": "Chevron ELC Antifreeze",
+     "url": "https://cglapps.chevron.com/sdspds/PDSDetailPage.aspx?docDataId=76886&docFormat=PDF"
     }
    ],
    "advertencia": "Por favor recordar usar los implementos de seguridad, los aceites y grasas calientes pueden causar quemaduras y heridas graves durante la manipulación de relubricado. Se recomienda realizar mantenimientos preventivos para observar el funcionamiento tribológico, detectar taponamientos o alzas de temperatura en el sistema. Recordar la importancia de la buena estibación y limpieza de los implementos de lubricación. Se recomienda suministrar esta ficha de lubricación al OEM para su aprobación de garantía. Antes de accionar los equipos se debe verificar los niveles. LAS GRÁFICAS DE PUNTOS DE LUBRICACIÓN PUEDEN VARIAR DESDE EL MANUAL VS IN SITU, POR ENDE EL LUBRICADOR Y JEFE DE LUBRICADORES DEBEN VERIFICAR EN CAMPO LOS PUNTOS DE LUBRICADO.",
