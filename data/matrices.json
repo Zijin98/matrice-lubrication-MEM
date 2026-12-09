@@ -1,6 +1,6 @@
 {
  "esquema": 2,
- "actualizado": "2026-12-09T11:09:14-05:00",
+ "actualizado": "2026-12-09T11:27:27-05:00",
  "plantilla": {
   "lugar": "Proyecto Buriticá",
   "departamento": "Departamento de Tribología",
@@ -17235,7 +17235,7 @@
    "codigo": "",
    "lugar": "Proyecto Buriticá",
    "fechaElaboracion": "2026-12-09",
-   "actualizado": "2026-12-09T11:09:14-05:00",
+   "actualizado": "2026-12-09T11:27:27-05:00",
    "imagen": "",
    "foto": "img/fotos/h015-zoomlion-mxgbn3pk.jpg",
    "puntos": [
@@ -17252,8 +17252,8 @@
     },
     {
      "componente": "TRANSMISIÓN",
-     "codigoLIS": "GL-5-80W90-M-G2",
-     "lubricante": "Chevron Delo Gear EP SAE 80W90",
+     "codigoLIS": "GL5-80W90-M-G2",
+     "lubricante": "Chevron Delo Gear LS SAE 80W90",
      "cantidad": "",
      "tarea": "Lubricado",
      "intervaloCambio": "1000",
@@ -17280,7 +17280,7 @@
      "tarea": "Lubricado",
      "intervaloCambio": "1000",
      "metodo": "Manual",
-     "intervaloMuestreo": "250",
+     "intervaloMuestreo": "500",
      "revisionNivel": ""
     },
     {
@@ -17296,8 +17296,8 @@
     },
     {
      "componente": "MANDOS FINALES",
-     "codigoLIS": "GL-5-80W90-M-G2",
-     "lubricante": "Chevron Delo Gear EP SAE 80W90",
+     "codigoLIS": "GL5-80W90-M-G2",
+     "lubricante": "Chevron Delo Gear LS SAE 80W90",
      "cantidad": "",
      "tarea": "Lubricado",
      "intervaloCambio": "1000",
