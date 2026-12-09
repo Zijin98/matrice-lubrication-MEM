@@ -1,6 +1,6 @@
 {
  "esquema": 2,
- "actualizado": "2026-12-09T16:48:24-05:00",
+ "actualizado": "2026-12-09T16:50:07-05:00",
  "plantilla": {
   "lugar": "Proyecto Buriticá",
   "departamento": "Departamento de Tribología",
@@ -61,7 +61,7 @@
   },
   "chevron-delo-torqforce-sae-50": {
    "nombre": "Chevron Delo TORQFORCE SAE 50",
-   "imagen": ""
+   "imagen": "img/lubricantes/chevron-delo-torqforce-sae-50-mxgnv78n.jpg"
   },
   "chevron-elc-antifreeze": {
    "nombre": "Chevron ELC Antifreeze",
@@ -957,7 +957,7 @@
    "codigo": "",
    "lugar": "Proyecto Buriticá",
    "fechaElaboracion": "2024-01-08",
-   "actualizado": "2026-12-07T15:51:08-05:00",
+   "actualizado": "2026-12-09T16:50:07-05:00",
    "imagen": "img/equipos/cat-excavadora-313d2l.jpg",
    "puntos": [
     {
@@ -977,9 +977,9 @@
      "lubricante": "Chevron Delo TORQFORCE SAE 10W",
      "cantidad": "22,7",
      "tarea": "Lubricado",
-     "intervaloCambio": "1000 H",
+     "intervaloCambio": "2000 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "500 H",
+     "intervaloMuestreo": "1000 H",
      "revisionNivel": ""
     },
     {
@@ -988,7 +988,7 @@
      "lubricante": "Chevron Delo TORQFORCE SAE 50",
      "cantidad": "0,8",
      "tarea": "Lubricado",
-     "intervaloCambio": "2000 H",
+     "intervaloCambio": "1000 H",
      "metodo": "Manual",
      "intervaloMuestreo": "500 H",
      "revisionNivel": ""
@@ -1010,7 +1010,7 @@
      "lubricante": "Chevron ELC Antifreeze",
      "cantidad": "N/A",
      "tarea": "Lubricado",
-     "intervaloCambio": "N/A",
+     "intervaloCambio": "8000 H",
      "metodo": "Manual",
      "intervaloMuestreo": "N/A",
      "revisionNivel": ""
@@ -1030,8 +1030,8 @@
      "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=431199&docFormat=PDF"
     },
     {
-     "nombre": "Chevron Delo Eli Corrosion Inhibitor",
-     "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=431003&docFormat=PDF"
+     "nombre": "Chevron ELC Antifreeze",
+     "url": "https://cglapps.chevron.com/sdspds/PDSDetailPage.aspx?docDataId=76886&docFormat=PDF"
     }
    ],
    "advertencia": "Por favor recordar usar los implementos de seguridad, los aceites y grasas calientes pueden causar quemaduras y heridas graves durante la manipulación de relubricado. Se recomienda realizar mantenimientos preventivos para observar el funcionamiento tribológico, detectar taponamientos o alzas de temperatura en el sistema. Recordar la importancia de la buena estibación y limpieza de los implementos de lubricación. Se recomienda suministrar esta ficha de lubricación al OEM para su aprobación de garantía. Antes de accionar los equipos se debe verificar los niveles. LAS GRÁFICAS DE PUNTOS DE LUBRICACIÓN PUEDEN VARIAR DESDE EL MANUAL VS IN SITU, POR ENDE EL LUBRICADOR Y JEFE DE LUBRICADORES DEBEN VERIFICAR EN CAMPO LOS PUNTOS DE LUBRICADO.",
