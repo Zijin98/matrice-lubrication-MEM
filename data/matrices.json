@@ -1,6 +1,6 @@
 {
  "esquema": 2,
- "actualizado": "2026-12-09T14:35:19-05:00",
+ "actualizado": "2026-12-09T14:51:56-05:00",
  "plantilla": {
   "lugar": "Proyecto Buriticá",
   "departamento": "Departamento de Tribología",
@@ -127,7 +127,7 @@
    "codigo": "",
    "lugar": "Proyecto Buriticá",
    "fechaElaboracion": "2024-01-08",
-   "actualizado": "2026-10-31T15:30:37-05:00",
+   "actualizado": "2026-12-09T14:51:56-05:00",
    "imagen": "img/equipos/cat-moto-grade-120k.jpg",
    "puntos": [
     {
@@ -136,7 +136,7 @@
      "lubricante": "Chevron Delo 400 XLE SB SAE 15W40",
      "cantidad": "4,8",
      "tarea": "Lubricado",
-     "intervaloCambio": "250 H",
+     "intervaloCambio": "500 H",
      "metodo": "Manual",
      "intervaloMuestreo": "250 H",
      "revisionNivel": ""
@@ -147,9 +147,9 @@
      "lubricante": "Chevron Delo TORQFORCE SAE 10W",
      "cantidad": "12,1",
      "tarea": "Lubricado",
-     "intervaloCambio": "",
+     "intervaloCambio": "2000 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "",
+     "intervaloMuestreo": "1000 H",
      "revisionNivel": ""
     },
     {
@@ -158,9 +158,9 @@
      "lubricante": "Chevron Delo TORQFORCE SAE 30",
      "cantidad": "13,7",
      "tarea": "Lubricado",
-     "intervaloCambio": "",
+     "intervaloCambio": "1000 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "",
+     "intervaloMuestreo": "500 H",
      "revisionNivel": ""
     },
     {
@@ -169,9 +169,9 @@
      "lubricante": "Chevron Delo TORQFORCE SAE 30",
      "cantidad": "12,9",
      "tarea": "Lubricado",
-     "intervaloCambio": "",
+     "intervaloCambio": "2000 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "",
+     "intervaloMuestreo": "1000 H",
      "revisionNivel": ""
     },
     {
@@ -180,9 +180,9 @@
      "lubricante": "Chevron Delo Gear LS SAE 80W90",
      "cantidad": "2",
      "tarea": "Lubricado",
-     "intervaloCambio": "",
+     "intervaloCambio": "2000 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "",
+     "intervaloMuestreo": "1000 H",
      "revisionNivel": ""
     },
     {
@@ -191,9 +191,9 @@
      "lubricante": "Chevron Delo TORQFORCE SAE 30",
      "cantidad": "1,8",
      "tarea": "Lubricado",
-     "intervaloCambio": "",
+     "intervaloCambio": "1000 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "",
+     "intervaloMuestreo": "500 H",
      "revisionNivel": ""
     },
     {
@@ -202,7 +202,7 @@
      "lubricante": "Chevron ELC Antifreeze",
      "cantidad": "N/A",
      "tarea": "N/A",
-     "intervaloCambio": "",
+     "intervaloCambio": "8000 H",
      "metodo": "Manual",
      "intervaloMuestreo": "",
      "revisionNivel": ""
@@ -224,6 +224,10 @@
     {
      "nombre": "Chevron Delo TORQFORCE SAE 10W",
      "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=431199&docFormat=PDF"
+    },
+    {
+     "nombre": "Chevron ELC Antifreeze",
+     "url": "https://cglapps.chevron.com/sdspds/PDSDetailPage.aspx?docDataId=76886&docFormat=PDF"
     }
    ],
    "advertencia": "Por favor recordar usar los implementos de seguridad, los aceites y grasas calientes pueden causar quemaduras y heridas graves durante la manipulación de relubricado. Se recomienda realizar mantenimientos preventivos para observar el funcionamiento tribológico, detectar taponamientos o alzas de temperatura en el sistema. Recordar la importancia de la buena estibación y limpieza de los implementos de lubricación. Se recomienda suministrar esta ficha de lubricación al OEM para su aprobación de garantía. Antes de accionar los equipos se debe verificar los niveles. LAS GRÁFICAS DE PUNTOS DE LUBRICACIÓN PUEDEN VARIAR DESDE EL MANUAL VS IN SITU, POR ENDE EL LUBRICADOR Y JEFE DE LUBRICADORES DEBEN VERIFICAR EN CAMPO LOS PUNTOS DE LUBRICADO.",
@@ -245,55 +249,55 @@
   },
   {
    "id": "G002",
-   "activo": "CAT MOTO GRADE 120M",
+   "activo": "CAT MOTO GRADE 120K",
    "codigo": "",
    "lugar": "Proyecto Buriticá",
    "fechaElaboracion": "2024-01-08",
-   "actualizado": "2026-10-31T16:12:53-05:00",
-   "imagen": "img/equipos/cat-moto-grade-120m.jpg",
+   "actualizado": "2026-12-09T14:51:56-05:00",
+   "imagen": "img/equipos/cat-moto-grade-120k.jpg",
    "puntos": [
     {
      "componente": "MOTOR",
      "codigoLIS": "CK4-15W40-B-G3",
      "lubricante": "Chevron Delo 400 XLE SB SAE 15W40",
-     "cantidad": "3,7",
+     "cantidad": "4,8",
      "tarea": "Lubricado",
-     "intervaloCambio": "",
+     "intervaloCambio": "500 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "",
+     "intervaloMuestreo": "250 H",
      "revisionNivel": ""
     },
     {
      "componente": "HIDRÁULICO",
      "codigoLIS": "CKT-10W-M-G2",
      "lubricante": "Chevron Delo TORQFORCE SAE 10W",
-     "cantidad": "16,9",
+     "cantidad": "12,1",
      "tarea": "Lubricado",
-     "intervaloCambio": "",
+     "intervaloCambio": "2000 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "",
+     "intervaloMuestreo": "1000 H",
      "revisionNivel": ""
     },
     {
      "componente": "TRANSMISIÓN",
      "codigoLIS": "CKT-30-M-G2",
      "lubricante": "Chevron Delo TORQFORCE SAE 30",
-     "cantidad": "16,5",
+     "cantidad": "13,7",
      "tarea": "Lubricado",
-     "intervaloCambio": "",
+     "intervaloCambio": "1000 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "",
+     "intervaloMuestreo": "500 H",
      "revisionNivel": ""
     },
     {
      "componente": "TANDEM",
      "codigoLIS": "CKT-30-M-G2",
      "lubricante": "Chevron Delo TORQFORCE SAE 30",
-     "cantidad": "15,6",
+     "cantidad": "12,9",
      "tarea": "Lubricado",
-     "intervaloCambio": "",
+     "intervaloCambio": "2000 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "",
+     "intervaloMuestreo": "1000 H",
      "revisionNivel": ""
     },
     {
@@ -302,9 +306,9 @@
      "lubricante": "Chevron Delo Gear LS SAE 80W90",
      "cantidad": "2",
      "tarea": "Lubricado",
-     "intervaloCambio": "",
+     "intervaloCambio": "2000 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "",
+     "intervaloMuestreo": "1000 H",
      "revisionNivel": ""
     },
     {
@@ -313,9 +317,9 @@
      "lubricante": "Chevron Delo TORQFORCE SAE 30",
      "cantidad": "1,8",
      "tarea": "Lubricado",
-     "intervaloCambio": "",
+     "intervaloCambio": "1000 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "",
+     "intervaloMuestreo": "500 H",
      "revisionNivel": ""
     },
     {
@@ -324,7 +328,7 @@
      "lubricante": "Chevron ELC Antifreeze",
      "cantidad": "N/A",
      "tarea": "N/A",
-     "intervaloCambio": "",
+     "intervaloCambio": "8000 H",
      "metodo": "Manual",
      "intervaloMuestreo": "",
      "revisionNivel": ""
@@ -346,6 +350,10 @@
     {
      "nombre": "Chevron Delo TORQFORCE SAE 10W",
      "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=431199&docFormat=PDF"
+    },
+    {
+     "nombre": "Chevron ELC Antifreeze",
+     "url": "https://cglapps.chevron.com/sdspds/PDSDetailPage.aspx?docDataId=76886&docFormat=PDF"
     }
    ],
    "advertencia": "Por favor recordar usar los implementos de seguridad, los aceites y grasas calientes pueden causar quemaduras y heridas graves durante la manipulación de relubricado. Se recomienda realizar mantenimientos preventivos para observar el funcionamiento tribológico, detectar taponamientos o alzas de temperatura en el sistema. Recordar la importancia de la buena estibación y limpieza de los implementos de lubricación. Se recomienda suministrar esta ficha de lubricación al OEM para su aprobación de garantía. Antes de accionar los equipos se debe verificar los niveles. LAS GRÁFICAS DE PUNTOS DE LUBRICACIÓN PUEDEN VARIAR DESDE EL MANUAL VS IN SITU, POR ENDE EL LUBRICADOR Y JEFE DE LUBRICADORES DEBEN VERIFICAR EN CAMPO LOS PUNTOS DE LUBRICADO.",
@@ -367,55 +375,55 @@
   },
   {
    "id": "G003",
-   "activo": "CAT MOTO GRADE 120M",
+   "activo": "CAT MOTO GRADE 120K",
    "codigo": "",
    "lugar": "Proyecto Buriticá",
    "fechaElaboracion": "2024-01-08",
-   "actualizado": null,
-   "imagen": "img/equipos/cat-moto-grade-120m.jpg",
+   "actualizado": "2026-12-09T14:51:56-05:00",
+   "imagen": "img/equipos/cat-moto-grade-120k.jpg",
    "puntos": [
     {
      "componente": "MOTOR",
      "codigoLIS": "CK4-15W40-B-G3",
      "lubricante": "Chevron Delo 400 XLE SB SAE 15W40",
-     "cantidad": "3,7",
+     "cantidad": "4,8",
      "tarea": "Lubricado",
-     "intervaloCambio": "",
+     "intervaloCambio": "500 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "",
+     "intervaloMuestreo": "250 H",
      "revisionNivel": ""
     },
     {
      "componente": "HIDRÁULICO",
      "codigoLIS": "CKT-10W-M-G2",
      "lubricante": "Chevron Delo TORQFORCE SAE 10W",
-     "cantidad": "16,9",
+     "cantidad": "12,1",
      "tarea": "Lubricado",
-     "intervaloCambio": "",
+     "intervaloCambio": "2000 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "",
+     "intervaloMuestreo": "1000 H",
      "revisionNivel": ""
     },
     {
      "componente": "TRANSMISIÓN",
      "codigoLIS": "CKT-30-M-G2",
      "lubricante": "Chevron Delo TORQFORCE SAE 30",
-     "cantidad": "16,5",
+     "cantidad": "13,7",
      "tarea": "Lubricado",
-     "intervaloCambio": "",
+     "intervaloCambio": "1000 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "",
+     "intervaloMuestreo": "500 H",
      "revisionNivel": ""
     },
     {
      "componente": "TANDEM",
      "codigoLIS": "CKT-30-M-G2",
      "lubricante": "Chevron Delo TORQFORCE SAE 30",
-     "cantidad": "15,6",
+     "cantidad": "12,9",
      "tarea": "Lubricado",
-     "intervaloCambio": "",
+     "intervaloCambio": "2000 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "",
+     "intervaloMuestreo": "1000 H",
      "revisionNivel": ""
     },
     {
@@ -424,9 +432,9 @@
      "lubricante": "Chevron Delo Gear LS SAE 80W90",
      "cantidad": "2",
      "tarea": "Lubricado",
-     "intervaloCambio": "",
+     "intervaloCambio": "2000 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "",
+     "intervaloMuestreo": "1000 H",
      "revisionNivel": ""
     },
     {
@@ -435,9 +443,9 @@
      "lubricante": "Chevron Delo TORQFORCE SAE 30",
      "cantidad": "1,8",
      "tarea": "Lubricado",
-     "intervaloCambio": "",
+     "intervaloCambio": "1000 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "",
+     "intervaloMuestreo": "500 H",
      "revisionNivel": ""
     },
     {
@@ -446,7 +454,7 @@
      "lubricante": "Chevron ELC Antifreeze",
      "cantidad": "N/A",
      "tarea": "N/A",
-     "intervaloCambio": "",
+     "intervaloCambio": "8000 H",
      "metodo": "Manual",
      "intervaloMuestreo": "",
      "revisionNivel": ""
@@ -468,6 +476,10 @@
     {
      "nombre": "Chevron Delo TORQFORCE SAE 10W",
      "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=431199&docFormat=PDF"
+    },
+    {
+     "nombre": "Chevron ELC Antifreeze",
+     "url": "https://cglapps.chevron.com/sdspds/PDSDetailPage.aspx?docDataId=76886&docFormat=PDF"
     }
    ],
    "advertencia": "Por favor recordar usar los implementos de seguridad, los aceites y grasas calientes pueden causar quemaduras y heridas graves durante la manipulación de relubricado. Se recomienda realizar mantenimientos preventivos para observar el funcionamiento tribológico, detectar taponamientos o alzas de temperatura en el sistema. Recordar la importancia de la buena estibación y limpieza de los implementos de lubricación. Se recomienda suministrar esta ficha de lubricación al OEM para su aprobación de garantía. Antes de accionar los equipos se debe verificar los niveles. LAS GRÁFICAS DE PUNTOS DE LUBRICACIÓN PUEDEN VARIAR DESDE EL MANUAL VS IN SITU, POR ENDE EL LUBRICADOR Y JEFE DE LUBRICADORES DEBEN VERIFICAR EN CAMPO LOS PUNTOS DE LUBRICADO.",
