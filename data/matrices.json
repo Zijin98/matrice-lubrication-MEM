@@ -1,6 +1,6 @@
 {
  "esquema": 2,
- "actualizado": "2026-12-09T16:59:06-05:00",
+ "actualizado": "2026-12-09T17:00:07-05:00",
  "plantilla": {
   "lugar": "Proyecto Buriticá",
   "departamento": "Departamento de Tribología",
@@ -1846,7 +1846,7 @@
    "codigo": "",
    "lugar": "Proyecto Buriticá",
    "fechaElaboracion": "2024-01-08",
-   "actualizado": "2026-11-11T10:23:42-05:00",
+   "actualizado": "2026-12-09T17:00:07-05:00",
    "imagen": "img/equipos/cat-980l.jpg",
    "puntos": [
     {
@@ -1910,7 +1910,7 @@
      "lubricante": "Chevron ELC Antifreeze",
      "cantidad": "N/A",
      "tarea": "Lubricado",
-     "intervaloCambio": "2000 H",
+     "intervaloCambio": "8000 H",
      "metodo": "Manual",
      "intervaloMuestreo": "N/A",
      "revisionNivel": ""
@@ -1922,8 +1922,8 @@
      "url": "https://cglapps.chevron.com/MSDSPDS/PDSDetailPage.aspx?docDataId=482303&docFormat=PDF"
     },
     {
-     "nombre": "Chevron Delo Eli Corrosion Inhibitor",
-     "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=431003&docFormat=PDF"
+     "nombre": "Chevron ELC Antifreeze",
+     "url": "https://cglapps.chevron.com/sdspds/PDSDetailPage.aspx?docDataId=76886&docFormat=PDF"
     },
     {
      "nombre": "Chevron Delo TORQFORCE SAE 30",
