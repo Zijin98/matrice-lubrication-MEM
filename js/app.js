@@ -814,7 +814,7 @@ function vistaPaneles() {
     estado.paneles = {
       inicioOriginal: clonar(inicio), inicio: clonar(inicio),
       gruposOriginal: clonar(estado.datos.grupos || {}), grupos: clonar(estado.datos.grupos || {}),
-      eliminar: new Set(), pendientes: {}, q: '', abiertos: new Set(),
+      eliminar: new Set(), pendientes: {}, q: '', abiertos: new Set(), equipos: {},
     };
   }
   const pn = estado.paneles, def = textosInicio({ inicio: {} });
@@ -834,6 +834,8 @@ function vistaPaneles() {
       ${htmlBuscador('Buscar modelo, flota o equipo')}
       <p class="conteo" id="p-conteo"></p>
       <ul class="paneles-lista" id="p-lista"></ul>
+      <datalist id="dl-modelos-p">${unicos(estado.datos.equipos.map((e) => e.modelo)).sort().map((x) => `<option value="${esc(x)}">`).join('')}</datalist>
+      <datalist id="dl-flotas-p">${unicos([...estado.datos.equipos.map((e) => e.flota), ...(estado.datos.ih08 || []).map((e) => e.flota)]).sort().map((x) => `<option value="${esc(x)}">`).join('')}</datalist>
     </fieldset>
     <div class="ed-acciones"><div class="contenedor">
       <button type="button" class="btn btn-fantasma" data-accion="cancelar-paneles">Cancelar</button>
@@ -848,6 +850,16 @@ function vistaPaneles() {
   f.addEventListener('input', (e) => {
     const t = e.target;
     if (t.dataset.ini) pn.inicio[t.dataset.ini] = t.value;
+    if (t.dataset.gm) {
+      const m = t.closest('[data-panel]').dataset.panel;
+      pn.equipos[m] = { ...(pn.equipos[m] || {}), [t.dataset.gm]: t.value };
+      const av = t.closest('.campo').querySelector('[data-aviso-union]');
+      if (av) {
+        const nuevo = norm(t.value);
+        const otro = t.dataset.gm === 'modelo' && nuevo && nuevo.toUpperCase() !== m.toUpperCase() ? unicos(estado.datos.equipos.map((e) => e.modelo)).find((x) => x && x.toUpperCase() === nuevo.toUpperCase()) : null;
+        av.innerHTML = otro ? `${I('alerta', 'i-peq')} Ya existe el modelo <b>${esc(otro)}</b> (${delModelo(otro).length} equipo${delModelo(otro).length === 1 ? '' : 's'}): al guardar, estos equipos se unen a ese panel.` : '';
+      }
+    }
     if (t.dataset.gk) {
       const m = t.closest('[data-panel]').dataset.panel;
       pn.grupos[m] = { ...(pn.grupos[m] || {}), [t.dataset.gk]: t.type === 'checkbox' ? t.checked : t.value };
@@ -902,6 +914,10 @@ function pintarPaneles() {
       </button>
       ${abierto ? `<div class="panel-cuerpo">${del ? `<p class="aviso-rojo">${I('alerta')}<span>Al guardar se ${g.eqs.length === 1 ? 'eliminará la matriz' : `eliminarán las ${g.eqs.length} matrices`} de este modelo (${esc(g.eqs.map((e) => e.equipo).join(', '))}) y el panel desaparece del inicio.</span></p>
           <button type="button" class="btn btn-sec" data-accion="restaurar-modelo" data-modelo="${esc(m)}">${I('izq')} No eliminar</button>` : `
+        <div class="rejilla rejilla-2">
+          <label class="campo"><span>Modelo de los equipos</span><input data-gm="modelo" value="${esc((pn.equipos[m] || {}).modelo ?? m)}" list="dl-modelos-p" autocomplete="off"><small>Cambia el modelo de los ${g.eqs.length} equipo${g.eqs.length === 1 ? '' : 's'} de este panel. Si escribe un modelo que ya existe, se unen en un solo panel.</small><small class="aviso-union" data-aviso-union></small></label>
+          <label class="campo"><span>Flota</span><input data-gm="flota" value="${esc((pn.equipos[m] || {}).flota ?? (unicos(g.eqs.map((e) => e.flota)).length === 1 ? g.eqs[0].flota || '' : ''))}" placeholder="${esc(unicos(g.eqs.map((e) => e.flota)).join(' / ') || 'Ej.: Long Hole')}" list="dl-flotas-p" autocomplete="off"><small>Se aplica a todos los equipos de este panel (filtro Flota).</small></label>
+        </div>
         <label class="campo"><span>Nombre que se muestra</span><input data-gk="nombre" value="${esc(c.nombre || '')}" placeholder="${esc(m)}" autocomplete="off"><small>Vacío = nombre del modelo (${esc(m)}). El modelo en el IH08 y los filtros no cambian.</small></label>
         <label class="campo"><span>Texto del panel</span><textarea data-gk="texto" rows="2" placeholder="${esc(d.texto)}">${esc(c.texto || '')}</textarea><small>Vacío = nombre de las matrices de sus equipos.</small></label>
         <div class="ed-lub" style="border:0;padding-left:0">
@@ -932,6 +948,15 @@ function cambiosPaneles(pn) {
     if (norm(a.texto) !== norm(b.texto)) out.push(`Panel ${m} · Texto: ${fmt(a.texto)} → ${fmt(b.texto)}`);
     if (norm(a.foto) !== norm(b.foto)) out.push(`Panel ${m} · Foto ${!b.foto ? 'propia quitada (usa la del equipo)' : a.foto ? 'reemplazada' : 'agregada'}`);
     if (!!a.oculto !== !!b.oculto) out.push(`Panel ${m}: ${b.oculto ? 'oculto en el inicio' : 'visible de nuevo en el inicio'}`);
+  });
+  Object.entries(pn.equipos).sort().forEach(([m, c]) => {
+    if (pn.eliminar.has(m)) return;
+    const eqs = delModelo(m), cods = eqs.map((e) => e.equipo).join(', ');
+    if (c.modelo !== undefined && norm(c.modelo) && norm(c.modelo) !== m) out.push(`Modelo de ${eqs.length} equipo${eqs.length === 1 ? '' : 's'} (${cods}): ${m} → ${norm(c.modelo)}`);
+    if (c.flota !== undefined && norm(c.flota)) {
+      const antes = unicos(eqs.map((e) => e.flota)).join(' / ');
+      if (norm(c.flota) !== antes) out.push(`Flota de ${eqs.length} equipo${eqs.length === 1 ? '' : 's'} del modelo ${m} (${cods}): ${fmt(antes)} → ${norm(c.flota)}`);
+    }
   });
   [...pn.eliminar].sort().forEach((m) => {
     const eqs = delModelo(m);
@@ -1022,6 +1047,24 @@ async function guardarPanelesEnGitHub(pn, registro, progreso) {
         const limpio = Object.fromEntries([['nombre', norm(c.nombre)], ['texto', norm(c.texto)], ['foto', norm(c.foto)], ['oculto', !!c.oculto]].filter(([, v]) => v));
         if (Object.keys(limpio).length) remoto.grupos[m] = limpio; else delete remoto.grupos[m];
       });
+      // Modelo y flota de los equipos de cada panel (unir paneles si el modelo ya existe)
+      const tocados = [];
+      Object.entries(pn.equipos).forEach(([m, c]) => {
+        if (pn.eliminar.has(m)) return;
+        let nuevoM = norm(c.modelo);
+        if (nuevoM) nuevoM = unicos(remoto.equipos.map((e) => e.modelo)).find((x) => x && x.toUpperCase() === nuevoM.toUpperCase()) || nuevoM;
+        const nuevaF = norm(c.flota);
+        remoto.equipos.filter((e) => (e.modelo || '') === m).forEach((e) => {
+          let cambio = false;
+          if (nuevoM && nuevoM !== m) { e.modelo = nuevoM; cambio = true; }
+          if (nuevaF && nuevaF !== e.flota) { e.flota = nuevaF; cambio = true; }
+          if (cambio) { e.actualizado = ahora; tocados.push(e.equipo); }
+        });
+        if (nuevoM && nuevoM !== m && remoto.grupos[m]) {
+          if (!remoto.grupos[nuevoM]) remoto.grupos[nuevoM] = remoto.grupos[m];
+          delete remoto.grupos[m];
+        }
+      });
       // Eliminar modelos completos
       const borrados = [];
       pn.eliminar.forEach((m) => {
@@ -1033,7 +1076,7 @@ async function guardarPanelesEnGitHub(pn, registro, progreso) {
       remoto.actualizado = ahora;
 
       progreso('Actualizando el historial de cambios…');
-      const histNuevo = await agregarAlHistorial(repo, { fecha: ahora, ...registro, aplicadoA: borrados });
+      const histNuevo = await agregarAlHistorial(repo, { fecha: ahora, ...registro, aplicadoA: unicos([...tocados, ...borrados]) });
 
       progreso('Guardando en GitHub…');
       const usadas = new Set(Object.values(remoto.grupos || {}).map((g) => g.foto));
