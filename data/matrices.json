@@ -1,6 +1,6 @@
 {
  "esquema": 2,
- "actualizado": "2026-12-09T11:27:27-05:00",
+ "actualizado": "2026-12-09T13:38:00-05:00",
  "plantilla": {
   "lugar": "Proyecto Buriticá",
   "departamento": "Departamento de Tribología",
@@ -2035,11 +2035,11 @@
   },
   {
    "id": "DL006",
-   "activo": "SIMBA 1254",
+   "activo": "SIMBA H1254",
    "codigo": "",
    "lugar": "Proyecto Buriticá",
    "fechaElaboracion": "2024-01-08",
-   "actualizado": "2026-11-11T10:29:39-05:00",
+   "actualizado": "2026-12-09T13:38:00-05:00",
    "imagen": "img/equipos/simba-1254.jpg",
    "puntos": [
     {
@@ -2146,11 +2146,11 @@
   },
   {
    "id": "DL007",
-   "activo": "SIMBA 1254",
+   "activo": "SIMBA H1254",
    "codigo": "",
    "lugar": "Proyecto Buriticá",
    "fechaElaboracion": "2024-01-08",
-   "actualizado": "2026-11-11T10:31:17-05:00",
+   "actualizado": "2026-12-09T13:38:00-05:00",
    "imagen": "img/equipos/simba-1254.jpg",
    "puntos": [
     {
@@ -2161,7 +2161,7 @@
      "tarea": "Lubricado",
      "intervaloCambio": "250 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "125 H",
+     "intervaloMuestreo": "125",
      "revisionNivel": ""
     },
     {
