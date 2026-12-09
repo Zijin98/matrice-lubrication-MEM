@@ -1,6 +1,6 @@
 {
  "esquema": 2,
- "actualizado": "2026-12-09T16:37:01-05:00",
+ "actualizado": "2026-12-09T16:42:57-05:00",
  "plantilla": {
   "lugar": "Proyecto Buriticá",
   "departamento": "Departamento de Tribología",
@@ -1620,7 +1620,7 @@
    "codigo": "",
    "lugar": "Proyecto Buriticá",
    "fechaElaboracion": "2025-12-20",
-   "actualizado": null,
+   "actualizado": "2026-12-09T16:42:57-05:00",
    "imagen": "img/equipos/re-0006.jpg",
    "puntos": [
     {
@@ -1629,9 +1629,9 @@
      "lubricante": "Chevron Delo 400 XLE SB SAE 15W40",
      "cantidad": "2.3 gal",
      "tarea": "Lubricado",
-     "intervaloCambio": "125 h",
+     "intervaloCambio": "250 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "125 h",
+     "intervaloMuestreo": "125 H",
      "revisionNivel": ""
     },
     {
@@ -1640,9 +1640,9 @@
      "lubricante": "Chevron Hydraulic Oil AW-M 68",
      "cantidad": "29 gal",
      "tarea": "Lubricado",
-     "intervaloCambio": "2000 Hrs",
+     "intervaloCambio": "2000 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "1000 Hrs (PM Motor Diesel)",
+     "intervaloMuestreo": "1000 H",
      "revisionNivel": ""
     },
     {
@@ -1651,9 +1651,9 @@
      "lubricante": "Chevron 1000 THF",
      "cantidad": "5 gal",
      "tarea": "Lubricado",
-     "intervaloCambio": "2000 Hrs",
+     "intervaloCambio": "1000 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "500 Hrs",
+     "intervaloMuestreo": "500 H",
      "revisionNivel": ""
     },
     {
@@ -1662,9 +1662,9 @@
      "lubricante": "Chevron 1000 THF",
      "cantidad": "5.5 gal",
      "tarea": "Lubricado",
-     "intervaloCambio": "2000 Hrs",
+     "intervaloCambio": "1000 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "500 Hrs",
+     "intervaloMuestreo": "500 H",
      "revisionNivel": ""
     },
     {
@@ -1673,9 +1673,9 @@
      "lubricante": "Chevron Delo Gear LS SAE 80W90",
      "cantidad": "2. gal",
      "tarea": "Lubricado",
-     "intervaloCambio": "1000 Hrs",
+     "intervaloCambio": "1000 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "500 Hrs",
+     "intervaloMuestreo": "500 H",
      "revisionNivel": ""
     },
     {
@@ -1684,20 +1684,9 @@
      "lubricante": "Chevron Delo Gear LS SAE 80W90",
      "cantidad": "4.5 gal",
      "tarea": "Lubricado",
-     "intervaloCambio": "1000 Hrs",
+     "intervaloCambio": "1000 H",
      "metodo": "Manual",
-     "intervaloMuestreo": "500 Hrs",
-     "revisionNivel": ""
-    },
-    {
-     "componente": "COMPRESOR",
-     "codigoLIS": "DAH-46-S-PAO",
-     "lubricante": "Chevron cetus PAO ISO 46",
-     "cantidad": "1.5 gal",
-     "tarea": "Lubricado",
-     "intervaloCambio": "250 hrs",
-     "metodo": "Manual",
-     "intervaloMuestreo": "N/A",
+     "intervaloMuestreo": "500 H",
      "revisionNivel": ""
     },
     {
@@ -1706,7 +1695,7 @@
      "lubricante": "Chevron ELC Antifreeze",
      "cantidad": "N/A",
      "tarea": "Lubricado",
-     "intervaloCambio": "N/A",
+     "intervaloCambio": "8000 H",
      "metodo": "Manual",
      "intervaloMuestreo": "N/A",
      "revisionNivel": ""
@@ -1722,8 +1711,16 @@
      "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=412567&docFormat=PDF"
     },
     {
-     "nombre": "Chevron cetus PAO ISO 46",
-     "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=395532&docFormat=PDF"
+     "nombre": "Chevron 1000 THF",
+     "url": "https://cglapps.chevron.com/sdspds/PDSDetailPage.aspx?docDataId=77322&docFormat=PDF"
+    },
+    {
+     "nombre": "DELO GEAR LS SAE 80W-90",
+     "url": "https://cglapps.chevron.com/sdspds/PDSDetailPage.aspx?docDataId=515698&docFormat=PDF"
+    },
+    {
+     "nombre": "Chevron ELC Antifreeze",
+     "url": "https://cglapps.chevron.com/sdspds/PDSDetailPage.aspx?docDataId=76886&docFormat=PDF"
     }
    ],
    "advertencia": "Por favor recordar usar los implementos de seguridad, los aceites y grasas calientes pueden causar quemaduras y heridas graves durante la manipulación de relubricado. Se recomienda realizar mantenimientos preventivos para observar el funcionamiento tribológico, detectar taponamientos o alzas de temperatura en el sistema. Recordar la importancia de la buena estibación y limpieza de los implementos de lubricación. Se recomienda suministrar esta ficha de lubricación al OEM para su aprobación de garantía. Antes de accionar los equipos se debe verificar los niveles. LAS GRÁFICAS DE PUNTOS DE LUBRICACIÓN PUEDEN VARIAR DESDE EL MANUAL VS IN SITU, POR ENDE EL LUBRICADOR Y JEFE DE LUBRICADORES DEBEN VERIFICAR EN CAMPO LOS PUNTOS DE LUBRICADO.",
@@ -1736,7 +1733,7 @@
    },
    "incendios": "Use niebla de agua, espuma, materiales químicos secos y dióxido de carbono (CO₂) para extinguir las llamas.",
    "departamento": "Departamento de Tribología",
-   "foto": "img/fotos/re-0006.jpg",
+   "foto": "img/fotos/re-0006-mxgngb8w.jpg",
    "equipo": "RE006",
    "descripcion": "BACKHOE 851FX CASE RE006",
    "modelo": "851FX",
