@@ -1,6 +1,6 @@
 {
  "esquema": 2,
- "actualizado": "2026-12-12T14:01:14-05:00",
+ "actualizado": "2026-12-16T16:31:37-05:00",
  "plantilla": {
   "lugar": "Proyecto Buriticá",
   "departamento": "Departamento de Tribología",
@@ -17429,7 +17429,7 @@
    "codigo": "",
    "lugar": "Proyecto Buriticá",
    "fechaElaboracion": "2026-12-09",
-   "actualizado": "2026-12-12T14:01:14-05:00",
+   "actualizado": "2026-12-16T16:31:37-05:00",
    "imagen": "",
    "foto": "img/fotos/h015-zoomlion-mxgbn3pk.jpg",
    "puntos": [
@@ -17501,8 +17501,8 @@
     },
     {
      "componente": "Frenos",
-     "codigoLIS": "",
-     "lubricante": "Liquido de frenos DOT-4",
+     "codigoLIS": "HM-68-M-G2",
+     "lubricante": "Chevron Hydraulic Oil AW-M 68",
      "cantidad": "",
      "tarea": "Lubricado",
      "intervaloCambio": "1000",
@@ -17523,6 +17523,10 @@
     {
      "nombre": "Chevron randon HD ISO 46",
      "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=326122&docFormat=PDF"
+    },
+    {
+     "nombre": "Chevron Hydraulic Oil AW-M 68",
+     "url": "https://cglapps.chevron.com/msdspds/PDSDetailPage.aspx?docDataId=412567&docFormat=PDF"
     }
    ],
    "advertencia": "Por favor recordar usar los implementos de seguridad, los aceites y grasas calientes pueden causar quemaduras y heridas graves durante la manipulación de relubricado. Se recomienda realizar mantenimientos preventivos para observar el funcionamiento tribológico, detectar taponamientos o alzas de temperatura en el sistema. Recordar la importancia de la buena estibación y limpieza de los implementos de lubricación. Se recomienda suministrar esta ficha de lubricación al OEM para su aprobación de garantía. Antes de accionar los equipos se debe verificar los niveles. LAS GRÁFICAS DE PUNTOS DE LUBRICACIÓN PUEDEN VARIAR DESDE EL MANUAL VS IN SITU, POR ENDE EL LUBRICADOR Y JEFE DE LUBRICADORES DEBEN VERIFICAR EN CAMPO LOS PUNTOS DE LUBRICADO.",
